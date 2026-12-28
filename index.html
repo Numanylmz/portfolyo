@@ -55,7 +55,7 @@ section{position:relative;scroll-margin-top:0}
 
 /* dice masters */
 .dm{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:clamp(24px,4vw,72px);align-items:center;padding:clamp(44px,5vw,96px) var(--m) clamp(70px,9vw,170px)}
-.dm figure{border-radius:clamp(14px,1.6vw,28px);overflow:hidden;aspect-ratio:1232/706}
+.dm figure{border-radius:clamp(14px,1.6vw,28px);overflow:hidden;aspect-ratio:16/9;background:#000}
 ul.et{list-style:none;padding:0;margin-top:1.4em;display:flex;flex-wrap:wrap;gap:8px}
 ul.et li{font-weight:700;border:2px solid currentColor;border-radius:99px;padding:.32em .9em}
 .bos{display:grid;grid-template-columns:repeat(4,1fr)}
@@ -158,7 +158,7 @@ ul.et li{font-weight:700;border:2px solid currentColor;border-radius:99px;paddin
 <main>
 <section id="p1">
   <div class="dm">
-    <figure id="film"><img class="f" src="img/kapsul.webp" width="1232" height="706" alt="Dice Masters’ın Steam görseli: oyunun logosu, zar kafalı kurpiye ve önde büyük süslü zarlar"></figure>
+    <figure id="film"><video class="f" src="video/film.mp4" poster="img/kapsul.webp" width="1280" height="720" muted playsinline loop preload="metadata" aria-label="Dice Masters logo filmi: bir zar masaya yuvarlanıyor, çatlıyor, silindir şapkasını takıyor ve oyunun logosuna dönüşüyor"></video></figure>
     <div><h2>Dice Masters</h2><p class="big" style="margin-top:.8em">Yalnız gece ortaya çıkan bir kumarhanede, dört kişiye kadar kasaya karşı oynanan bir zar roguelike’ı.</p>
     <ul class="et"><li>Unreal Engine</li><li>2–4 kişi online co-op</li><li>Oynanabilir demo hazır</li></ul></div>
   </div>
@@ -231,6 +231,9 @@ nav.addEventListener('click',e=>{const a=e.target.closest('a');if(!a||e.metaKey|
 /* kartlar ve rakipler fareye bakar */
 document.querySelectorAll('.kart').forEach(c=>{c.addEventListener('pointermove',e=>{if(e.pointerType==='touch'||sakin.matches)return;const b=c.offsetParent.getBoundingClientRect(),x=Math.min(1,Math.max(0,(e.clientX-b.left-c.offsetLeft)/c.offsetWidth)),y=Math.min(1,Math.max(0,(e.clientY-b.top-c.offsetTop)/c.offsetHeight));c.classList.add('on');c.style.cssText=`--rx:${(.5-y)*22}deg;--ry:${(x-.5)*26}deg;--mx:${x*100}%;--my:${y*100}%`});c.addEventListener('pointerleave',()=>{c.classList.remove('on');c.style.setProperty('--rx','0deg');c.style.setProperty('--ry','0deg')})});
 $('bos').addEventListener('pointermove',e=>{if(e.pointerType!=='touch'&&!sakin.matches)$('bos').style.setProperty('--px',(e.clientX/innerWidth-.5)*22+'px')});
+
+/* film görününce oynar, dokununca durur */
+const v=$('film').firstElementChild;let durdu=sakin.matches;if(durdu)v.controls=true;else{new IntersectionObserver(([e])=>{e.isIntersecting&&!durdu?v.play().catch(()=>{v.controls=true}):v.pause()},{threshold:.35}).observe(v);v.onclick=()=>{durdu=!durdu;durdu?v.pause():v.play()}}
 
 let last=0,busy=false;z.onclick=()=>{if(busy||mesgul)return;busy=true;t.textContent='Dönüyor';let k=0,n;const go=()=>{do{n=1+Math.floor(Math.random()*6)}while(n===+d.dataset.n||(k===9&&n===last));d.dataset.n=n;A.forEach((a,i)=>a.classList.toggle('on',i===n-1));if(k++<9)return setTimeout(go,60+k*16);last=n;t.textContent=n+' geldi';setTimeout(async()=>{await git('p'+n);busy=false;t.textContent='Yeniden at'},600)};go()}}
 </script>
