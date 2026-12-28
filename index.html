@@ -28,8 +28,8 @@ h1,h2,h3{font-weight:900;font-stretch:125%;line-height:.98;letter-spacing:-.025e
 h2{font-size:clamp(36px,5.2vw,92px)}
 h3{font-size:clamp(20px,1.7vw,29px);letter-spacing:-.01em;line-height:1.1}
 p{max-width:44ch;text-wrap:pretty}
-.big{font-size:clamp(20px,1.9vw,32px);line-height:1.3;font-weight:500;max-width:32ch}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.giz{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 section{position:relative;scroll-margin-top:0}
 .in{padding:clamp(44px,6vw,110px) var(--m)}
 
@@ -47,10 +47,8 @@ section{position:relative;scroll-margin-top:0}
 .nav span.n{position:absolute;left:14px;right:8px;bottom:12px;z-index:1;display:flex;align-items:center;gap:9px;font-weight:800;line-height:1.05;font-size:clamp(14px,1.08vw,18px)}
 
 /* dice masters */
-.dm{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:clamp(24px,4vw,72px);align-items:center;padding:clamp(44px,5vw,96px) var(--m) clamp(70px,9vw,170px)}
-.dm figure{border-radius:clamp(14px,1.6vw,28px);overflow:hidden;aspect-ratio:16/9;background:#000}
-ul.et{list-style:none;padding:0;margin-top:1.4em;display:flex;flex-wrap:wrap;gap:8px}
-ul.et li{font-weight:700;border:2px solid currentColor;border-radius:99px;padding:.32em .9em}
+.dm{padding:clamp(20px,2.6vw,46px) var(--m) clamp(64px,8vw,150px)}
+.dm figure{max-width:1280px;margin-inline:auto;border-radius:clamp(14px,1.6vw,28px);overflow:hidden;aspect-ratio:16/9;background:#000}
 .bos{display:grid;grid-template-columns:repeat(6,1fr)}.bos.iki{grid-template-columns:1fr 1fr}
 .bos figure{height:clamp(300px,30.5vw,580px);background:var(--b);color:var(--c,#fff)}.bos.iki figure{height:clamp(300px,36vw,680px)}
 .bos .kes{position:absolute;inset:-14% 0 0;overflow:hidden}
@@ -60,17 +58,17 @@ ul.et li{font-weight:700;border:2px solid currentColor;border-radius:99px;paddin
 .bos figcaption{position:absolute;left:0;bottom:0;right:0;padding:70px 22px 20px;font-weight:900;font-stretch:120%;font-size:clamp(17px,1.62vw,30px);line-height:1;letter-spacing:-.015em;background:linear-gradient(#0000,var(--b) 74%)}
 
 /* zarlar */
-#p2{background:var(--yel)}.zh{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(16px,3vw,56px);align-items:end}
-.zl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:center;justify-items:center;gap:clamp(18px,3vw,56px) clamp(12px,2.2vw,42px);margin-top:clamp(30px,4vw,76px)}
+#p2{background:var(--yel)}
+.zl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:center;justify-items:center;gap:clamp(18px,3vw,56px) clamp(12px,2.2vw,42px);}
 .zl img{width:100%;height:auto;filter:drop-shadow(0 18px 14px #7a4a0070);animation:yuz 4.6s ease-in-out var(--d) infinite alternate;transition:scale .35s cubic-bezier(.2,.9,.3,1.3),rotate .5s cubic-bezier(.2,.9,.3,1.2)}
 .zl img:hover{scale:1.1;rotate:14deg}
 @keyframes yuz{from{transform:translateY(5px) rotate(-2.5deg)}to{transform:translateY(-8px) rotate(2.5deg)}}
 
 /* chimera */
-#p3{background:var(--sky)}#p3 h2{font-size:clamp(34px,3.3vw,66px)}
-.ada{height:clamp(300px,50vw,900px);overflow:hidden}
-.yer,.ik{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(12px,1.6vw,28px);align-items:center;padding:clamp(30px,3.6vw,66px) var(--m) clamp(44px,5vw,90px)}
-.yer>div,.ik>div{grid-column:span 2;padding-right:1vw}.yer figure,.ik figure{grid-column:span 2;aspect-ratio:16/10;border-radius:clamp(12px,1.4vw,24px);overflow:hidden}.yer figure.g,.ik figure.g{grid-column:span 4;aspect-ratio:2}.yer figure:nth-of-type(n+2){grid-column:span 3;aspect-ratio:16/9}
+#p3{background:var(--sky)}#p3 h2{position:absolute;left:var(--m);top:clamp(18px,3vw,56px);font-size:clamp(34px,4.8vw,96px)}
+.ada{position:relative;height:clamp(300px,50vw,900px);overflow:hidden}
+.yer,.ik{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(12px,1.6vw,28px);align-items:stretch;padding:clamp(30px,3.6vw,66px) var(--m) clamp(44px,5vw,90px)}
+.yer figure,.ik figure{grid-column:span 2;aspect-ratio:16/10;border-radius:clamp(12px,1.4vw,24px);overflow:hidden}.yer figure.g,.ik figure.g{grid-column:span 4;aspect-ratio:2}.yer figure.y,.ik figure.y{aspect-ratio:auto}.y img.f{position:absolute;inset:0}.ik figure.t{grid-column:1/-1;aspect-ratio:3.1}
 
 /* skinler */
 .sk{display:grid;grid-template-columns:repeat(6,1fr)}
@@ -78,9 +76,8 @@ ul.et li{font-weight:700;border:2px solid currentColor;border-radius:99px;paddin
 .sk img{width:auto;max-width:94%;max-height:78%;object-fit:contain;transition:scale .35s cubic-bezier(.2,.9,.3,1.3);transform-origin:50% 100%}
 .sk figure:hover img{scale:1.08}
 .sk figcaption{font-weight:900;font-stretch:118%;font-size:clamp(18px,1.6vw,28px);margin-top:.6em;line-height:1}
-.up{background:var(--vio);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(28px,4vw,80px);align-items:center}
-.up h2{font-size:clamp(34px,4vw,72px)}
-.cards{display:flex;gap:clamp(8px,1.4vw,26px);justify-content:center}
+.up{background:var(--vio);color:#fff}
+.cards{display:flex;gap:clamp(8px,3vw,60px);justify-content:center}
 .kart{position:relative;flex:0 1 31.5%;max-width:340px;transform-style:preserve-3d;transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) scale(var(--sc,1));transition:transform .45s cubic-bezier(.2,.8,.3,1)}
 .kart.on{--sc:1.07;transition-duration:.08s;z-index:1}
 .kart img{width:100%;height:auto}
@@ -126,16 +123,15 @@ ul.et li{font-weight:700;border:2px solid currentColor;border-radius:99px;paddin
 .ad{grid-template-columns:1fr;gap:12px}
 .nav{grid-template-columns:repeat(6,1fr)}.nav a{height:clamp(130px,26vw,240px);grid-column:span 2}.nav a:nth-child(n+4){grid-column:span 3}
 .sk{grid-template-columns:repeat(3,1fr)}.sk figure{height:clamp(210px,46vw,430px)}
-.dm,.up,.zh{grid-template-columns:minmax(0,1fr)}
-.up{gap:34px}
 .bos{grid-template-columns:repeat(3,1fr)}.bos figure{height:clamp(230px,62vw,600px)}.bos.iki figure{height:clamp(220px,58vw,560px)}.bos .kes{inset:0}
-.yer>div,.ik>div,.yer figure.g,.ik figure.g{grid-column:1/-1}.yer>div,.ik>div{margin-bottom:10px}#p3 h2{font-size:clamp(36px,8vw,76px)}
+.yer figure.g,.ik figure.g{grid-column:1/-1}.yer figure,.ik figure,.yer figure.y,.ik figure.y{grid-column:span 3;aspect-ratio:16/10}.ik figure.g{order:-1}
 }
 @media(max-width:600px){
 .hero{height:54svh}
+.ada{height:auto}.ada .f{height:70vw}#p3 h2{position:static;padding:22px var(--m) 0;font-size:10vw}#p3 .yer{padding-top:18px}
 .ad h1{font-size:10.1vw}
-.nav,.sk,.bos{grid-template-columns:1fr 1fr}.bos.d6 figure{height:88vw}.nav a,.nav a:nth-child(n+4){height:38vw;grid-column:auto}.nav a:first-child{grid-column:1/-1}.sk figure{height:62vw}
-.zl{grid-template-columns:1fr 1fr}.ik figure{grid-column:span 3}.ik figure:last-of-type{grid-column:1/-1;aspect-ratio:2}
+.nav,.sk,.bos{grid-template-columns:1fr 1fr}.bos.d6 figure{height:88vw}.nav a,.nav a:nth-child(n+4){height:38vw;grid-column:auto}.nav a:first-child{grid-column:1/-1}.nav a:first-child>img{width:46%}.sk figure{height:62vw}
+.zl{grid-template-columns:1fr 1fr}.ik figure.t{aspect-ratio:2}
 .bos figcaption{padding-inline:14px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.zl img{animation:none;transition:none}.gec{display:none}.nav a>img,.sk img,.bos img{transition:none}.kart{transform:none}}
@@ -151,9 +147,7 @@ ul.et li{font-weight:700;border:2px solid currentColor;border-radius:99px;paddin
 <main>
 <section id="p1">
   <div class="dm">
-    <figure id="film"><video class="f" src="video/film.mp4" poster="img/kapsul.webp" width="1280" height="720" muted playsinline loop preload="metadata" aria-label="Dice Masters logo filmi: bir zar masaya yuvarlanıyor, çatlıyor, silindir şapkasını takıyor ve oyunun logosuna dönüşüyor"></video></figure>
-    <div><h2>Dice Masters</h2><p class="big" style="margin-top:.8em">Yalnız gece ortaya çıkan bir kumarhanede, dört kişiye kadar kasaya karşı oynanan bir zar roguelike’ı.</p>
-    <ul class="et"><li>Unreal Engine</li><li>2–4 kişi online co-op</li><li>Oynanabilir demo hazır</li></ul></div>
+    <figure id="film"><video class="f" src="video/film.mp4" poster="img/kapsul.webp" width="1280" height="720" muted playsinline loop preload="metadata" aria-label="Dice Masters logo filmi: bir zar masaya yuvarlanıyor, çatlıyor, silindir şapkasını takıyor ve oyunun logosuna dönüşüyor"></video></figure><h2 class="giz">Dice Masters</h2>
   </div>
   <div id="bos">
   <div class="bos d6">
@@ -172,34 +166,35 @@ ul.et li{font-weight:700;border:2px solid currentColor;border-radius:99px;paddin
 </section>
 
 <section id="p2">
-  <div class="in"><div class="zh"><h2>Her zar ayrı bir eşya</h2><p class="big">Kendi modeli, kendi efekti, kendi kartı var. Kırılınca kendi malzemesinden parçalar saçıyor.</p></div><div class="zl" id="zl"></div></div>
+  <div class="in"><h2 class="giz">Zarlar</h2><div class="zl" id="zl"></div></div>
 </section>
 
 <section id="p3">
-  <div class="ada"><img class="f" src="img/c-fener.webp" width="1920" height="1080" loading="lazy" alt="ChimeraPunk adası: kırmızı beyaz deniz feneri, pembe ve yeşil yuvarlak ağaçlar, arkada karlı dağ"></div>
-  <div class="yer"><div><h2>ChimeraPunk</h2><p class="big" style="margin-top:.7em">12 robotluk bir battle royale. Boyanmış gibi yumuşak bir ada ve tuğla binalı bir liman kenti.</p></div>
+  <div class="ada"><img class="f" src="img/c-fener.webp" width="1920" height="1080" loading="lazy" alt="ChimeraPunk adası: kırmızı beyaz deniz feneri, pembe ve yeşil yuvarlak ağaçlar, arkada karlı dağ"><h2>ChimeraPunk</h2></div>
+  <div class="yer">
   <figure class="g"><img class="f" src="img/c-ada.webp" width="1920" height="1080" loading="lazy" alt="Adanın tamamı havadan: ormanlar, tepeler, kumsal ve iki iskele"></figure>
+  <figure class="y"><img class="f" src="img/c-kule.webp" width="1920" height="1080" loading="lazy" alt="Kentin saat kulesi meydanı, çevresinde yuvarlak ağaçlar"></figure>
   <figure><img class="f" src="img/c-kent.webp" width="1920" height="1080" loading="lazy" alt="Liman kenti havadan: tuğla binalar, sarı vinçler, konteynerler, arkada dağlar"></figure>
-  <figure><img class="f" src="img/c-kule.webp" width="1920" height="1080" loading="lazy" alt="Kentin saat kulesi meydanı, çevresinde yuvarlak ağaçlar"></figure>
   <figure><img class="f" src="img/c-orman.webp" width="1920" height="1080" loading="lazy" alt="Sık çam ormanı, arkada deniz ve dağ"></figure>
   <figure><img class="f" src="img/c-iskele.webp" width="1920" height="1080" loading="lazy" alt="Kumsalda ahşap balıkçı iskelesi ve kırmızı tekne"></figure></div>
 </section>
 
 <section id="p4">
   <div class="sk" id="sk"></div>
-  <div class="up in"><div><h2>Robotunu parça parça yükselt</h2><p style="margin-top:1em">Her kart tek bir parçayı güçlendirir. Rengi ve şekli parçayı, çerçevesi nadirliğini söyler. Bazı kartlar parçayı evrimleştirir.</p>
-  <ul class="et" aria-label="Yükseltilebilen parçalar"><li>Kafa</li><li>Sol kol</li><li>Sağ kol</li><li>Gövde</li><li>Bacaklar</li></ul></div>
+  <div class="up in"><h2 class="giz">Yükseltme kartları</h2>
   <div class="cards"><span class="kart" style="--kg:url(img/k1.webp)"><b></b><img src="img/k1.webp" width="412" height="612" loading="lazy" alt="Kafa kartı: Nişan, kristal çerçeve"><i class="isik"></i><i class="folyo"></i><i class="parla"></i></span><span class="kart" style="--kg:url(img/k2.webp)"><b></b><img src="img/k2.webp" width="412" height="612" loading="lazy" alt="Sol kol kartı: Delme, evrim hazır"><i class="isik"></i><i class="folyo"></i><i class="parla"></i></span><span class="kart" style="--kg:url(img/k3.webp)"><b></b><img src="img/k3.webp" width="412" height="612" loading="lazy" alt="Bacak kartı: Koşu, altın çerçeve"><i class="isik"></i><i class="folyo"></i><i class="parla"></i></span></div></div>
 </section>
 
 <section id="p5">
   <div class="sis"><img class="f" src="img/i-copluk.webp" width="1920" height="1080" loading="lazy" alt="Dev bir çöplüğün içi: sisli ışık, asılı vinç kıskacı, yırtık duvardan görünen şehir">
     <h2><img src="img/ikizlogo.webp" loading="lazy" alt="İkiz Devre"></h2></div>
-  <div class="ik"><div><p class="big">Terk edilmiş bir fabrika şehirde iki özdeş robot. İki kişilik online co‑op bulmaca ve aksiyon: makinelerin içine girip onları kontrol ediyorsunuz.</p><ul class="et"><li>Prototip</li><li>Hedef: Steam demosu</li></ul></div>
+  <div class="ik">
+  <figure class="y"><img class="f" src="img/i-gecit.webp" width="1920" height="1080" loading="lazy" alt="Preslenmiş hurda duvarların arasında dar bir geçit, ucunda vinç kıskacı"></figure>
   <figure class="g"><img class="f" src="img/i-duvar.webp" width="1920" height="1080" loading="lazy" alt="Yırtık duvarın içinden ışıkları yanan fabrika şehri"></figure>
-  <figure><img class="f" src="img/i-gecit.webp" width="1920" height="1080" loading="lazy" alt="Preslenmiş hurda duvarların arasında dar bir geçit, ucunda vinç kıskacı"></figure>
   <figure><img class="f" src="img/i-arena.webp" width="1920" height="1080" loading="lazy" alt="Siste kırmızı alarm ışığı yanan öğütücü havuzu"></figure>
-  <figure><img class="f" src="img/i-mezar.webp" width="1920" height="1080" loading="lazy" alt="Robot mezarlığı: paslı balyalardan bir kale ve büyük çanak anten"></figure></div>
+  <figure><img class="f" src="img/i-yigin.webp" width="1920" height="1080" loading="lazy" alt="Hurda yığınları, siste parlayan ışıklı pano ve asılı kıskaç"></figure>
+  <figure><img class="f" src="img/i-mezar.webp" width="1920" height="1080" loading="lazy" alt="Robot mezarlığı: paslı balyalardan bir kale ve büyük çanak anten"></figure>
+  <figure class="t"><img class="f" src="img/i-boru.webp" width="1920" height="1080" loading="lazy" alt="Yırtık çatının altından geçen dev boru, arkada şehir"></figure></div>
   <div class="gece"><img class="f" src="img/i-gece.webp" width="1920" height="1080" loading="lazy" alt="Gece fabrika şehri: karanlık kuleler, tek tük ışıklar, korkulukta iki küçük robot"></div>
 </section>
 
