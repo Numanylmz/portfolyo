@@ -45,7 +45,10 @@ section{position:relative;scroll-margin-top:0}
 /* kapak */
 .hero{position:relative;height:clamp(300px,64svh,860px);overflow:hidden;background:#3b0a10}
 .hero .f{object-position:50% 40%}
-.ad{background:repeating-conic-gradient(from 270deg at 50% 175%,#0000 0 2.6deg,#c08a2a22 2.6deg 5.2deg),linear-gradient(#fffaf0,#f3e0b8);border-block:3px solid #c9973a;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:clamp(18px,3vw,56px);padding:clamp(20px,2.4vw,42px) var(--m)}
+.ad{background:repeating-conic-gradient(from 270deg at 50% 175%,#0000 0 2.6deg,#c08a2a22 2.6deg 5.2deg),linear-gradient(#fffaf0,#f3e0b8);border-block:3px solid #c9973a;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:start;gap:clamp(8px,1vw,18px) clamp(18px,3vw,60px);padding:clamp(20px,2.4vw,44px) var(--m);position:relative;z-index:2}
+.ben{grid-row:1/3;align-self:end;width:clamp(230px,27vw,500px);height:auto;margin:-13vw 0 calc(-1*clamp(20px,2.4vw,44px));filter:drop-shadow(0 10px 18px #0006)}
+.isim span{display:block;font-weight:800;font-stretch:112%;font-size:clamp(17px,1.7vw,30px);color:#a3172a;margin-bottom:.35em}
+.ad{grid-template-rows:auto 1fr}.ad p{max-width:46ch;font-size:clamp(17px,1.55vw,27px);line-height:1.4}
 .ad h1{font-size:clamp(38px,6.3vw,116px);white-space:nowrap}
 .nav{display:grid;grid-template-columns:repeat(6,1fr)}
 .nav a{position:relative;height:clamp(150px,15vw,270px);overflow:hidden;text-decoration:none;color:#fff;background:var(--t) center/cover var(--b);background-blend-mode:var(--bl,normal)}
@@ -146,7 +149,7 @@ footer{color:#fff6e4;background:linear-gradient(#0a1220,#05080f)}
 .gec i:first-child img{left:0}.gec i:last-child img{right:0}
 
 @media(max-width:999px){
-.ad,.bas{grid-template-columns:minmax(0,1fr)}.ad{gap:12px}.bas{align-items:start}
+.bas{grid-template-columns:minmax(0,1fr)}.bas{align-items:start}
 .nav{grid-template-columns:repeat(6,1fr)}.nav a{height:clamp(130px,26vw,240px);grid-column:span 2}
 .sk figure{height:clamp(190px,36vw,430px)}
 .bos{grid-template-columns:repeat(3,1fr)}.bos figure{height:clamp(230px,62vw,600px)}.bos.iki figure{height:clamp(220px,58vw,560px)}.bos .kes{inset:0}
@@ -155,7 +158,7 @@ footer{color:#fff6e4;background:linear-gradient(#0a1220,#05080f)}
 @media(max-width:600px){
 .hero{height:54svh}
 .ada{height:76vw}.ada h3{top:12px;font-size:6.6vw}#p3::after{width:240%}.bas h2{font-size:10.4vw}.bas dl div{grid-template-columns:5.2em minmax(0,1fr)}
-.ad h1{font-size:10.1vw}
+.ad{grid-template-columns:minmax(0,1fr) 43vw;gap:12px 10px}.isim{grid-column:1/-1}.ad h1{font-size:10.1vw}.ben{grid-row:2;grid-column:2;width:47vw;margin:0 0 -20px -2vw}.ad p{grid-row:2;grid-column:1}
 .nav,.bos{grid-template-columns:1fr 1fr}.bos.d6 figure{height:88vw}.nav a{height:38vw;grid-column:auto}.sk figure,.sk figure:nth-child(-n+3){grid-column:span 6;height:62vw}.sk figure:nth-child(n+8){grid-column:span 6;height:62vw}.sk figure:last-child,.sk figure:first-child,.sk figure:nth-child(2),.sk figure:nth-child(3){grid-column:1/-1;height:98vw}.uc3{grid-template-columns:1fr 1fr}.uc3 figure:last-child{grid-column:1/-1;padding-top:46px}.uc3 figure:last-child::before{left:50%;top:22px;rotate:90deg}
 .zl{grid-template-columns:1fr 1fr}.ik figure.t{aspect-ratio:2}
 .bos figcaption{padding-inline:14px}
@@ -166,7 +169,7 @@ footer{color:#fff6e4;background:linear-gradient(#0a1220,#05080f)}
 <body>
 <header>
   <div class="hero"><img class="f" src="img/kapak.webp" width="2560" height="827" fetchpriority="high" alt="Dice Masters: silindir şapkalı, zar kafalı kurpiye kartları karıştırıyor, çevresinde on süslü zar havada duruyor"><div class="gec" aria-hidden="true"><i><img src="img/perde.webp" alt="" fetchpriority="high"></i><i><img src="img/perde.webp" alt=""></i></div></div>
-  <div class="ad"><h1>Numan Yılmaz</h1><p>Oyun yapıyorum: karakterini, dünyasını, arayüzünü. Endüstriyel tasarım okuyorum, Unreal Engine ve Unity’de çalışıyorum.</p></div>
+  <div class="ad"><img class="ben" src="img/numan.webp" width="591" height="758" alt="Numan Yılmaz: açık mavi şapka, gözlük, haki mont, telefonuyla ayna fotoğrafı çekiyor"><div class="isim"><span>Selam, ben</span><h1>Numan Yılmaz</h1></div><p>Endüstriyel tasarım okuyorum, bir yandan da oyun yapıyorum. En çok karakter, eşya, dünya, arayüz ve animasyonla uğraşıyorum. Unreal Engine ve Unity’de çalışıyorum.</p></div>
   <nav class="nav" aria-label="Bölümler" id="nav"></nav>
 </header>
 
