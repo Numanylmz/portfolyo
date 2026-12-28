@@ -36,22 +36,15 @@ section{position:relative;scroll-margin-top:0}
 /* kapak */
 .hero{position:relative;height:clamp(300px,64svh,860px);overflow:hidden;background:#3b0a10}
 .hero .f{object-position:50% 40%}
-.ad{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:clamp(18px,3vw,56px);padding:clamp(20px,2.4vw,42px) var(--m)}
+.ad{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:clamp(18px,3vw,56px);padding:clamp(20px,2.4vw,42px) var(--m)}
 .ad h1{font-size:clamp(38px,6.3vw,116px);white-space:nowrap}
-.zar{display:flex;align-items:center;gap:14px;font:800 clamp(17px,1.35vw,22px)/1 Archivo,sans-serif;font-stretch:112%;color:#fff;background:var(--red);border:0;border-radius:18px;padding:12px 24px 12px 12px;min-height:60px;cursor:pointer;transition:background .2s,transform .2s}
-.zar:hover{background:var(--ink);transform:translateY(-2px)}
-.pip{--s:36px;display:inline-grid;grid-template:repeat(3,1fr)/repeat(3,1fr);width:var(--s);height:var(--s);padding:calc(var(--s)*.14);background:#fff;border-radius:24%;flex:none}
-.pip i{width:82%;aspect-ratio:1;border-radius:50%;background:var(--ink);place-self:center;visibility:hidden}
-.pip[data-n="1"] i:nth-child(5),.pip[data-n="2"] :is(i:nth-child(1),i:nth-child(9)),.pip[data-n="3"] :is(i:nth-child(1),i:nth-child(5),i:nth-child(9)),.pip[data-n="4"] :is(i:nth-child(1),i:nth-child(3),i:nth-child(7),i:nth-child(9)),.pip[data-n="5"] :is(i:nth-child(1),i:nth-child(3),i:nth-child(5),i:nth-child(7),i:nth-child(9)),.pip[data-n="6"] :is(i:nth-child(1),i:nth-child(3),i:nth-child(4),i:nth-child(6),i:nth-child(7),i:nth-child(9)){visibility:visible}
 .nav{display:grid;grid-template-columns:repeat(6,1fr)}
 .nav a{position:relative;height:clamp(150px,15vw,270px);overflow:hidden;text-decoration:none;color:var(--c,#fff);background:var(--b)}
 .nav a>img{position:absolute;left:50%;top:14%;width:var(--w,70%);max-width:none;translate:-50% 0;transition:scale .35s cubic-bezier(.2,.9,.3,1.3);transform-origin:50% 60%}
 .nav a>img.f{inset:0;width:100%;translate:none}
-.nav a:hover>img,.nav a.on>img{scale:1.09}
+.nav a:hover>img{scale:1.09}
 .nav a::after{content:"";position:absolute;inset:auto 0 0;height:60px;background:linear-gradient(#0000,var(--b) 62%)}
 .nav span.n{position:absolute;left:14px;right:8px;bottom:12px;z-index:1;display:flex;align-items:center;gap:9px;font-weight:800;line-height:1.05;font-size:clamp(14px,1.08vw,18px)}
-.nav .pip{--s:24px}
-.nav a.on{outline:5px solid var(--ink);outline-offset:-5px;z-index:1}
 
 /* dice masters */
 .dm{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:clamp(24px,4vw,72px);align-items:center;padding:clamp(44px,5vw,96px) var(--m) clamp(70px,9vw,170px)}
@@ -125,7 +118,7 @@ ul.et li{font-weight:700;border:2px solid currentColor;border-radius:99px;paddin
 .gec i:first-child img{left:0}.gec i:last-child img{right:0}
 
 @media(max-width:999px){
-.ad{grid-template-columns:1fr auto}.ad p{grid-column:1/-1;grid-row:2}
+.ad{grid-template-columns:1fr;gap:12px}
 .nav{grid-template-columns:repeat(3,1fr)}.nav a{height:clamp(130px,26vw,240px)}
 .sk{grid-template-columns:repeat(3,1fr)}.sk figure{height:clamp(210px,46vw,430px)}
 .dm,.up,#p2{grid-template-columns:minmax(0,1fr)}
@@ -139,19 +132,18 @@ ul.et li{font-weight:700;border:2px solid currentColor;border-radius:99px;paddin
 }
 @media(max-width:600px){
 .hero{height:54svh}
-.ad{grid-template-columns:1fr}.ad h1{font-size:10.1vw}.ad p{grid-row:auto}.zar{justify-self:start}
+.ad h1{font-size:10.1vw}
 .nav,.sk{grid-template-columns:1fr 1fr}.nav a{height:38vw}.sk figure{height:62vw}
 .ik,.jobs{grid-template-columns:1fr}
 .bos figcaption{padding-inline:14px}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.zl img{animation:none}.gec{display:none}.nav a>img,.sk img,.bos img,.zar{transition:none}.kart{transform:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.zl img{animation:none}.gec{display:none}.nav a>img,.sk img,.bos img{transition:none}.kart{transform:none}}
 </style>
 </head>
 <body>
 <header>
   <div class="hero"><img class="f" src="img/kapak.webp" width="2560" height="827" fetchpriority="high" alt="Dice Masters: silindir şapkalı, zar kafalı kurpiye kartları karıştırıyor, çevresinde on süslü zar havada duruyor"><div class="gec" aria-hidden="true"><i><img src="img/perde.webp" alt="" fetchpriority="high"></i><i><img src="img/perde.webp" alt=""></i></div></div>
-  <div class="ad"><h1>Numan Yılmaz</h1><p>Oyun yapıyorum: karakterini, dünyasını, arayüzünü. Endüstriyel tasarım okuyorum, Unreal Engine’de çalışıyorum.</p>
-    <button class="zar" id="zar"><span class="pip" data-n="5" aria-hidden="true"></span><span id="zart" aria-live="polite">Zarı at</span></button></div>
+  <div class="ad"><h1>Numan Yılmaz</h1><p>Oyun yapıyorum: karakterini, dünyasını, arayüzünü. Endüstriyel tasarım okuyorum, Unreal Engine’de çalışıyorum.</p></div>
   <nav class="nav" aria-label="Bölümler" id="nav"></nav>
 </header>
 
@@ -212,11 +204,10 @@ ul.et li{font-weight:700;border:2px solid currentColor;border-radius:99px;paddin
 <script>
 {const $=i=>document.getElementById(i);
 const N=[['Dice Masters','hile','#e0212f','',78],['Zarlar','z-d20','#ffc629','#15120f',66],['ChimeraPunk','cayir','#2f7d32','',0],['Skinler','kukla','#2456e6','',62],['İkiz Devre','b01','#8fb3c0','#15120f',52],['Jam’de ne yaparım','z-cuha','#15120f','',58]];
-const pip=n=>`<span class="pip" data-n="${n}" aria-hidden="true">${'<i></i>'.repeat(9)}</span>`;
-const nav=$('nav');nav.innerHTML=N.map(([t,f,b,c,w],i)=>`<a href="#p${i+1}" style="--b:${b};--w:${w}%${c?';--c:'+c:''}"><img ${w?'':'class="f"'} src="img/${f}.webp" alt=""><span class="n">${pip(i+1)}${t}</span></a>`).join('');
+const nav=$('nav');nav.innerHTML=N.map(([t,f,b,c,w],i)=>`<a href="#p${i+1}" style="--b:${b};--w:${w}%${c?';--c:'+c:''}"><img ${w?'':'class="f"'} src="img/${f}.webp" alt=""><span class="n">${t}</span></a>`).join('');
 $('zl').innerHTML=[['d20',362,'Kırmızı simli yirmi yüzlü zar'],['d100',350,'Yüz yüzlü altın çerçeveli zar'],['rulet',295,'Rulet işlemeli zar'],['saat',306,'Madalyonlu gri zar'],['d12',345,'Kurukafalı lacivert on iki yüzlü zar'],['cuha',286,'Yeşil çuhalı, altın köşeli zar'],['yildiz',208,'Takımyıldızlı zar'],['cam',208,'Saydam cam zar'],['sarhos',162,'Turuncu saydam zar'],['d8',162,'Pusula işlemeli altın zar']].map(([f,w,a],i)=>`<img src="img/z-${f}.webp" style="--w:${w};--d:${-i*1.3}s" loading="lazy" alt="${a}">`).join('');
 $('sk').innerHTML=[['Kukla','kukla','#2456e6','','çarpışma testi mankeni gibi sarı siyah robot'],['Piksel','piksel','#ff5a86','','nane yeşili, oyun konsolu yüzlü robot'],['Denizaltı','denizalti','#ffc629','#15120f','yuvarlak lombozlu, yengeç bacaklı lacivert robot'],['Filiz','filiz','#17924f','','tek yeşil gözlü, sırtında çiçekli saksı taşıyan robot'],['Tekteker','tekteker','#ff7a2f','#15120f','tek büyük tekerlek üstünde, yarı kapalı sarı gözlü robot'],['Koza','koza','#bba4ff','#15120f','yarı saydam kabuklu, iki dev tekerlekli robot']].map(([n,f,b,c,a])=>`<figure style="--b:${b}${c?';--c:'+c:''}"><img src="img/${f}.webp" loading="lazy" alt="${n}: ${a}"><figcaption>${n}</figcaption></figure>`).join('');
-const z=$('zar'),d=z.querySelector('.pip'),t=$('zart'),A=[...nav.children],sakin=matchMedia('(prefers-reduced-motion:reduce)');d.innerHTML='<i></i>'.repeat(9);
+const sakin=matchMedia('(prefers-reduced-motion:reduce)');
 
 /* oyundaki perde ve rulet kapısı: iki yarım, yalnız transform */
 const hazir={};for(const n of['perde','kapi']){const g=new Image();g.onload=()=>hazir[n]=1;g.src=`img/${n}.webp`}
@@ -234,8 +225,7 @@ $('bos').addEventListener('pointermove',e=>{if(e.pointerType!=='touch'&&!sakin.m
 
 /* film görününce oynar, dokununca durur */
 const v=$('film').firstElementChild;let durdu=sakin.matches;if(durdu)v.controls=true;else{new IntersectionObserver(([e])=>{e.isIntersecting&&!durdu?v.play().catch(()=>{v.controls=true}):v.pause()},{threshold:.35}).observe(v);v.onclick=()=>{durdu=!durdu;durdu?v.pause():v.play()}}
-
-let last=0,busy=false;z.onclick=()=>{if(busy||mesgul)return;busy=true;t.textContent='Dönüyor';let k=0,n;const go=()=>{do{n=1+Math.floor(Math.random()*6)}while(n===+d.dataset.n||(k===9&&n===last));d.dataset.n=n;A.forEach((a,i)=>a.classList.toggle('on',i===n-1));if(k++<9)return setTimeout(go,60+k*16);last=n;t.textContent=n+' geldi';setTimeout(async()=>{await git('p'+n);busy=false;t.textContent='Yeniden at'},600)};go()}}
+}
 </script>
 </body>
 </html>
