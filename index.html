@@ -15,223 +15,224 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Roboto+Condensed:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--g:#170a0b;--p:#241113;--ink:#f3e9d6;--soft:#c9b8a4;--v:#d3a24c;--l:#d3a24c66;--u:min(1vw,17.2px);--o:4px;--m:calc(var(--u)*3.4)}
+:root{color-scheme:light;--ink:#15120f;--red:#e0212f;--teal:#0fa596;--yel:#ffc629;--sky:#9ad7ff;--vio:#2a1263;--fog:#d3e2e8;--m:clamp(18px,4.4vw,84px)}
 *{box-sizing:border-box;margin:0;min-width:0}
-html{scroll-behavior:smooth;background:var(--g)}
-body{background:var(--g);color:var(--ink);font:400 max(16px,calc(var(--u)*1.28))/1.42 "Roboto Condensed",sans-serif;overflow-x:clip}
-img{display:block;width:100%;height:100%;object-fit:cover}picture{display:contents}
-a{color:inherit}
-h1,h2,h3{font-family:"Abril Fatface",serif;font-weight:400;line-height:1;text-wrap:balance}
-h2{font-size:max(44px,calc(var(--u)*6))}
-h3{font-size:max(24px,calc(var(--u)*2.15));margin-bottom:.35em}
-p{max-width:46ch;text-wrap:pretty}
-.lead{font-size:max(19px,calc(var(--u)*1.72));line-height:1.32}
-.soft{color:var(--soft)}
-:focus-visible{outline:3px solid var(--v);outline-offset:3px}
-
-.b{position:relative;width:min(100%,1720px);margin:auto;display:grid;grid-template-columns:var(--m) repeat(12,minmax(0,1fr)) var(--m);gap:var(--o);scroll-margin-top:0}
-.b>*{position:relative}
-.t{padding:calc(var(--u)*1.9) calc(var(--u)*1.9) calc(var(--u)*1.9) 0;align-self:center}
-.meta{list-style:none;padding:0;margin-top:1.3em;display:grid;border-top:1px solid var(--l)}
-.meta li{padding:.5em 0;border-bottom:1px solid var(--l)}
-figure{overflow:hidden}
-figcaption,.cap{position:absolute;left:0;bottom:0;background:var(--g);padding:.35em .8em .2em 0;font-size:max(14px,calc(var(--u)*1.08));line-height:1.2}
-/* künye */
-.k{grid-column:2/14;display:flex;align-items:center;gap:calc(var(--u)*2.2);padding:calc(var(--u)*1.1) 0 calc(var(--u)*1.3);font-size:max(14px,calc(var(--u)*1.02));color:var(--soft)}
-.k>:last-child{margin-left:auto;display:flex;align-items:center;gap:.7em;color:var(--ink)}
-.pip{--s:30px;display:inline-grid;grid-template:repeat(3,1fr)/repeat(3,1fr);width:var(--s);height:var(--s);padding:calc(var(--s)*.14);background:var(--ink);border-radius:20%;flex:none}
-.pip i{width:80%;aspect-ratio:1;border-radius:50%;background:var(--g);place-self:center;visibility:hidden}
-.pip[data-n="1"] i:nth-child(5),.pip[data-n="2"] :is(i:nth-child(1),i:nth-child(9)),.pip[data-n="3"] :is(i:nth-child(1),i:nth-child(5),i:nth-child(9)),.pip[data-n="4"] :is(i:nth-child(1),i:nth-child(3),i:nth-child(7),i:nth-child(9)),.pip[data-n="5"] :is(i:nth-child(1),i:nth-child(3),i:nth-child(5),i:nth-child(7),i:nth-child(9)),.pip[data-n="6"] :is(i:nth-child(1),i:nth-child(3),i:nth-child(4),i:nth-child(6),i:nth-child(7),i:nth-child(9)){visibility:visible}
+html{scroll-behavior:smooth;background:#fff}
+body{background:#fff;color:var(--ink);font:450 clamp(17px,1.25vw,21px)/1.45 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+img,video{display:block;max-width:100%;height:auto}
+figure{position:relative}
+img.f,video.f{width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:900;font-stretch:125%;line-height:.98;letter-spacing:-.025em;text-wrap:balance}
+h2{font-size:clamp(36px,5.2vw,92px)}
+h3{font-size:clamp(20px,1.7vw,29px);letter-spacing:-.01em;line-height:1.1}
+p{max-width:44ch;text-wrap:pretty}
+.big{font-size:clamp(20px,1.9vw,32px);line-height:1.3;font-weight:500;max-width:32ch}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+section{position:relative;scroll-margin-top:0}
+.in{padding:clamp(44px,6vw,110px) var(--m)}
 
 /* kapak */
-.kapak{min-height:min(100svh,calc(var(--u)*66));grid-template-rows:1fr auto auto}
-.kapak .hero{grid-area:1/1/2/-1;min-height:calc(var(--u)*30)}
-.kapak .hero img{position:absolute;inset:0;object-position:50% 45%}
-.ad{grid-column:2/14;display:flex;align-items:flex-end;justify-content:space-between;gap:calc(var(--u)*3);padding:calc(var(--u)*1.2) 0 calc(var(--u)*1.4)}
-.ad h1{flex:none;font-size:max(50px,calc(var(--u)*8.6));white-space:nowrap}
-.ad p{flex:0 1 25em;font-size:max(16px,calc(var(--u)*1.2))}
-.zar{display:flex;align-items:center;gap:.7em;font:700 max(16px,calc(var(--u)*1.28))/1.1 "Roboto Condensed",sans-serif;color:var(--g);background:var(--v);border:0;padding:.55em 1.1em .55em .6em;min-height:48px;cursor:pointer;flex:none}
-.zar:hover{background:#e6b863}
-.zar .pip{--s:36px}
-.nav{grid-column:1/-1;display:grid;grid-template-columns:repeat(6,1fr);gap:var(--o)}
-.nav a{position:relative;aspect-ratio:1.62;overflow:hidden;text-decoration:none}
-.nav img{transition:scale .4s}
-.nav a:hover img{scale:1.05}
-.nav span.n{position:absolute;inset:auto 0 0;display:flex;align-items:center;gap:.6em;background:var(--g);padding:.55em .7em .6em;font-weight:500;line-height:1.1;font-size:max(14px,calc(var(--u)*1.12))}
-.nav .pip{--s:max(20px,calc(var(--u)*1.7))}
-.nav a.on span.n{background:var(--v);color:var(--g)}
+.hero{position:relative;height:clamp(300px,64svh,860px);overflow:hidden;background:#3b0a10}
+.hero .f{object-position:50% 40%}
+.ad{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:clamp(18px,3vw,56px);padding:clamp(20px,2.4vw,42px) var(--m)}
+.ad h1{font-size:clamp(38px,6.3vw,116px);white-space:nowrap}
+.zar{display:flex;align-items:center;gap:14px;font:800 clamp(17px,1.35vw,22px)/1 Archivo,sans-serif;font-stretch:112%;color:#fff;background:var(--red);border:0;border-radius:18px;padding:12px 24px 12px 12px;min-height:60px;cursor:pointer;transition:background .2s,transform .2s}
+.zar:hover{background:var(--ink);transform:translateY(-2px)}
+.pip{--s:36px;display:inline-grid;grid-template:repeat(3,1fr)/repeat(3,1fr);width:var(--s);height:var(--s);padding:calc(var(--s)*.14);background:#fff;border-radius:24%;flex:none}
+.pip i{width:82%;aspect-ratio:1;border-radius:50%;background:var(--ink);place-self:center;visibility:hidden}
+.pip[data-n="1"] i:nth-child(5),.pip[data-n="2"] :is(i:nth-child(1),i:nth-child(9)),.pip[data-n="3"] :is(i:nth-child(1),i:nth-child(5),i:nth-child(9)),.pip[data-n="4"] :is(i:nth-child(1),i:nth-child(3),i:nth-child(7),i:nth-child(9)),.pip[data-n="5"] :is(i:nth-child(1),i:nth-child(3),i:nth-child(5),i:nth-child(7),i:nth-child(9)),.pip[data-n="6"] :is(i:nth-child(1),i:nth-child(3),i:nth-child(4),i:nth-child(6),i:nth-child(7),i:nth-child(9)){visibility:visible}
+.nav{display:grid;grid-template-columns:repeat(6,1fr)}
+.nav a{position:relative;height:clamp(150px,15vw,270px);overflow:hidden;text-decoration:none;color:var(--c,#fff);background:var(--b)}
+.nav a>img{position:absolute;left:50%;top:14%;width:var(--w,70%);max-width:none;translate:-50% 0;transition:scale .35s cubic-bezier(.2,.9,.3,1.3);transform-origin:50% 60%}
+.nav a>img.f{inset:0;width:100%;translate:none}
+.nav a:hover>img,.nav a.on>img{scale:1.09}
+.nav a::after{content:"";position:absolute;inset:auto 0 0;height:60px;background:linear-gradient(#0000,var(--b) 62%)}
+.nav span.n{position:absolute;left:14px;right:8px;bottom:12px;z-index:1;display:flex;align-items:center;gap:9px;font-weight:800;line-height:1.05;font-size:clamp(14px,1.08vw,18px)}
+.nav .pip{--s:24px}
+.nav a.on{outline:5px solid var(--ink);outline-offset:-5px;z-index:1}
 
-/* ızgara yerleri */
-@media(min-width:1000px){
-#p1{grid-template-rows:calc(var(--u)*41) calc(var(--u)*24) auto}
-#p1 .h{grid-area:1/1/2/10}#p1 .t{grid-area:1/10/2/14;padding:0 0 0 calc(var(--u)*2)}
-#p1 .a{grid-area:2/1/3/4}#p1 .c{grid-area:2/4/3/6}#p1 .d{grid-area:2/6/3/8}#p1 .e{grid-area:2/8/3/-1}
-#p2{grid-template-rows:calc(var(--u)*22) calc(var(--u)*22) auto}
-#p2 .t{grid-area:1/2/2/6}#p2 .h{grid-area:1/6/3/11}#p2 .q1{grid-area:1/11/2/13}#p2 .q2{grid-area:1/13/2/-1}#p2 .q3{grid-area:2/11/3/13}#p2 .q4{grid-area:2/13/3/-1}#p2 .w{grid-area:2/1/3/6}
-#p3{grid-template-rows:calc(var(--u)*47) calc(var(--u)*20) auto}
-#p3 .h{grid-area:1/1/2/-1}#p3 h2{font-size:calc(var(--u)*5.3)}#p3 .t{grid-area:2/2/3/7}#p3 .a{grid-area:2/7/3/10}#p3 .c{grid-area:2/10/3/12}#p3 .d{grid-area:2/12/3/-1}
-#p4{grid-template-rows:auto calc(var(--u)*31) auto}
-#p4 .sk{grid-area:1/1/2/-1}#p4 .t{grid-area:2/2/3/6}#p4 .cards{grid-area:2/6/3/12}#p4 .slots{grid-area:2/12/3/14}
-#p5{grid-template-rows:calc(var(--u)*38) calc(var(--u)*23) auto}
-#p5 .h{grid-area:1/1/2/-1}#p5 .bot{grid-area:1/10/3/-1}#p5 .t{grid-area:2/2/3/6}#p5 .en{grid-area:2/6/3/10}#p5 .mk{grid-area:1/3/2/8}#p5 .bot{z-index:1}
-}
-/* film */
-.film{background:#0c0506}
-#p1 .e img{object-position:50% 12%}#p1 .a img{object-position:50% 25%}#p3 .d img{object-position:0 50%}
+/* dice masters */
+.dm{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:clamp(24px,4vw,72px);align-items:center;padding:clamp(44px,5vw,96px) var(--m) clamp(70px,9vw,170px)}
+.dm figure{border-radius:clamp(14px,1.6vw,28px);overflow:hidden;aspect-ratio:1232/706}
+ul.et{list-style:none;padding:0;margin-top:1.4em;display:flex;flex-wrap:wrap;gap:8px}
+ul.et li{font-weight:700;border:2px solid currentColor;border-radius:99px;padding:.32em .9em}
+.bos{display:grid;grid-template-columns:repeat(4,1fr)}
+.bos figure{height:clamp(330px,43vw,780px);background:var(--b);color:#fff}
+.bos .kes{position:absolute;inset:-14% 0 0;overflow:hidden}
+.bos .kes img{position:absolute;left:50%;top:0;width:97%;max-width:none;translate:calc(-50% + var(--px,0px)) 0;transition:translate .25s ease-out}
+.bos .ort{position:absolute;inset:0;overflow:hidden}
+.bos .ort img{scale:1.05;translate:var(--px,0px) 0;transition:translate .25s ease-out}
+.bos figcaption{position:absolute;left:0;bottom:0;right:0;padding:70px 22px 20px;font-weight:900;font-stretch:120%;font-size:clamp(18px,1.9vw,34px);line-height:1;letter-spacing:-.015em;background:linear-gradient(#0000,var(--b) 74%)}
+
+/* zarlar */
+#p2{background:var(--yel);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:stretch}
+.zl{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:clamp(10px,1.8vw,34px);margin-top:clamp(26px,3vw,54px)}
+.zl img{width:calc(var(--w)*clamp(.4px,.041vw,.8px));height:auto;filter:drop-shadow(0 14px 10px #7a4a0066);animation:yuz 4.6s ease-in-out var(--d) infinite alternate;will-change:transform}
+@keyframes yuz{from{transform:translateY(5px) rotate(-2.5deg)}to{transform:translateY(-8px) rotate(2.5deg)}}
+
+/* chimera */
+#p3{background:var(--sky)}#p3 h2{font-size:clamp(36px,4.25vw,76px)}
+.ada{height:clamp(300px,50vw,900px);overflow:hidden}
+.yer{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(2,minmax(0,1fr));gap:clamp(12px,1.6vw,28px);align-items:center;padding:clamp(30px,3.6vw,66px) var(--m) clamp(44px,5vw,90px)}
+.yer figure{aspect-ratio:16/10;border-radius:clamp(12px,1.4vw,24px);overflow:hidden}
+
 /* skinler */
-.line{position:relative;display:flex;align-items:flex-end;gap:calc(var(--u)*1.6);padding:calc(var(--u)*2.2) var(--m) 0;isolation:isolate}
-.iki{padding-inline:calc(var(--m) + 11%)}
-.line::before{content:"";position:absolute;inset:52% 0 0;background:#5a1a20;z-index:-1}
-.line figure{flex:var(--a) 1 0;overflow:visible;text-align:center;padding-bottom:calc(var(--u)*1)}
-.line img{height:auto;object-fit:contain;filter:drop-shadow(0 calc(var(--u)*.5) calc(var(--u)*.35) #1008)}
-.line figcaption{position:static;background:none;padding:.5em 0 0;font:400 max(17px,calc(var(--u)*1.8))/1.1 "Abril Fatface",serif;white-space:nowrap}
-.cards{display:flex;justify-content:center;align-items:center;gap:calc(var(--u)*1.2);padding-inline:calc(var(--u)*1.4)}
-.kart{position:relative;flex:0 1 31.5%;max-width:412px;transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) scale(var(--sc,1));transition:transform .45s cubic-bezier(.2,.8,.3,1);will-change:transform}
-.kart.on{--sc:1.06;transition-duration:.08s;z-index:1}
-.kart img{height:auto;object-fit:contain}
-.kart::after{content:"";position:absolute;inset:0;clip-path:polygon(8.7% 0,100% 0,100% 94%,91.3% 100%,0 100%,0 5.9%);background:radial-gradient(circle at var(--mx,50%) var(--my,50%),#fff6,#fff0 46%);opacity:0;transition:opacity .3s;pointer-events:none}
+.sk{display:grid;grid-template-columns:repeat(6,1fr)}
+.sk figure{background:var(--b);color:var(--c,#fff);height:clamp(280px,30vw,540px);display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:20px 8px 18px;overflow:hidden}
+.sk img{width:auto;max-width:94%;max-height:78%;object-fit:contain;transition:scale .35s cubic-bezier(.2,.9,.3,1.3);transform-origin:50% 100%}
+.sk figure:hover img{scale:1.08}
+.sk figcaption{font-weight:900;font-stretch:118%;font-size:clamp(18px,1.6vw,28px);margin-top:.6em;line-height:1}
+.up{background:var(--vio);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(28px,4vw,80px);align-items:center}
+.up h2{font-size:clamp(34px,4vw,72px)}
+.cards{display:flex;gap:clamp(8px,1.4vw,26px);justify-content:center}
+.kart{position:relative;flex:0 1 31.5%;max-width:340px;transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) scale(var(--sc,1));transition:transform .45s cubic-bezier(.2,.8,.3,1);will-change:transform}
+.kart.on{--sc:1.07;transition-duration:.08s;z-index:1}
+.kart img{width:100%;height:auto}
+.kart::after{content:"";position:absolute;inset:0;clip-path:polygon(8.7% 0,100% 0,100% 94%,91.3% 100%,0 100%,0 5.9%);background:radial-gradient(circle at var(--mx,50%) var(--my,50%),#fff7,#fff0 46%);opacity:0;transition:opacity .3s;pointer-events:none}
 .kart.on::after{opacity:1}
-.slots{align-self:center;list-style:none;padding:0;border-top:1px solid var(--l)}
-.slots li{border-bottom:1px solid var(--l);padding:.6em 0;font-weight:500}
+
 /* ikiz */
-#p5 .bot{align-self:end;height:calc(var(--u)*43);pointer-events:none}
-#p5 .bot img{object-fit:contain;object-position:50% 100%}
-.mk{align-self:end;height:calc(var(--u)*25)}.mk img{object-fit:contain;object-position:0 100%}
+#p5{background:var(--fog)}
+.sis{position:relative;height:clamp(320px,46vw,820px)}
+.sis>.f{position:absolute;inset:0;object-position:50% 100%}
+.sis h2 img{position:absolute;left:var(--m);top:clamp(28px,4.4vw,80px);width:clamp(210px,31vw,560px)}
+.sis .mk{position:absolute;left:33%;bottom:0;width:clamp(110px,20vw,370px)}
+.bot{position:absolute;right:var(--m);bottom:-19%;width:clamp(150px,25vw,410px);z-index:1}
+.ik{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) minmax(0,.62fr);gap:clamp(20px,3.4vw,64px);align-items:center}
+.ik figure{border-radius:clamp(12px,1.4vw,24px);overflow:hidden;aspect-ratio:1.8}
+
 /* jam */
-#p6{padding-top:calc(var(--u)*7);row-gap:0}
-#p6 h2{grid-column:2/14;margin-bottom:calc(var(--u)*3)}
-.jobs{grid-column:2/14;display:grid;grid-template-columns:repeat(4,1fr);list-style:none;padding:0;border-block:1px solid var(--l)}
-.jobs li{padding:calc(var(--u)*2) calc(var(--u)*1.8) calc(var(--u)*2.4);border-left:1px solid var(--l)}
-.jobs li:first-child{border:0;padding-left:0}
-.son{grid-column:2/14;display:flex;flex-wrap:wrap;gap:20px calc(var(--u)*3);align-items:center;justify-content:space-between;padding-block:calc(var(--u)*3) calc(var(--u)*4)}
-.son div{display:flex;flex-wrap:wrap;gap:10px}
-.btn{background:var(--v);color:var(--g);font-weight:700;text-decoration:none;padding:.8em 1.2em;min-height:46px}
-.btn:hover{background:#e6b863}
+.jobs{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(18px,2.4vw,44px);list-style:none;padding:0;margin-top:clamp(28px,3.6vw,64px)}
+.jobs li{border-top:7px solid var(--b);padding-top:18px}
+.jobs p{margin-top:.5em}
+.son{background:var(--red);color:#fff;display:flex;flex-wrap:wrap;gap:22px 40px;align-items:center;justify-content:space-between;padding:clamp(30px,3.6vw,64px) var(--m)}
+.son div{display:flex;flex-wrap:wrap;gap:12px}
+.btn{background:#fff;color:var(--ink);font-weight:800;font-stretch:112%;text-decoration:none;border-radius:16px;padding:16px 24px;transition:background .2s,color .2s}
+.btn:hover{background:var(--ink);color:#fff}
+
+/* sahne geçişi */
+@keyframes solac{to{transform:scaleX(.02);visibility:hidden}}
+.hero .gec i{animation:solac 1.5s cubic-bezier(.6,0,.2,1) .5s both}
+.gec{position:fixed;inset:0;z-index:50;pointer-events:none;overflow:hidden;visibility:hidden}
+.hero .gec{position:absolute;z-index:1;visibility:visible}
+.gec.go{visibility:visible}
+.gec i{position:absolute;top:0;bottom:0;width:50.05%;overflow:hidden}
+.gec i:first-child{left:0;transform-origin:0 50%}
+.gec i:last-child{right:0;transform-origin:100% 50%}
+.gec img{position:absolute;top:0;height:100%;width:200%;max-width:none;object-fit:cover}
+.gec i:first-child img{left:0}.gec i:last-child img{right:0}
 
 @media(max-width:999px){
-:root{--m:clamp(16px,4vw,32px)}
-.b{display:flex;flex-direction:column}
-.t,.k,.ad,.slots,#p6>*{margin-inline:var(--m)}
-.t{padding:34px 0;align-self:stretch}
-.k{gap:18px;padding:14px 0 44px}
-.k span:nth-child(2){display:none}
-.kapak{min-height:0}.kapak .hero{min-height:0;aspect-ratio:1.25}
-.ad{flex-direction:column;align-items:flex-start;gap:16px;padding:22px 0 24px}
-.ad h1{font-size:clamp(46px,13.4vw,110px)}.ad p{flex:none}
-.nav{grid-template-columns:repeat(3,1fr)}
-.h{aspect-ratio:1.6}
-#p1{display:grid;grid-template-columns:repeat(3,1fr)}#p1>*{grid-column:1/-1}#p1 .a,#p1 .c,#p1 .d{grid-column:auto;aspect-ratio:.62}#p1 .e{aspect-ratio:16/9}
-#p2{display:grid;grid-template-columns:repeat(4,1fr)}#p2>*{grid-column:1/-1}#p2 [class^=q]{grid-column:auto;aspect-ratio:1}#p2 .w{aspect-ratio:1.8}#p2 .h{aspect-ratio:1.35}
-#p3{display:grid;grid-template-columns:repeat(2,1fr)}#p3>*{grid-column:1/-1}#p3 .a,#p3 .c{grid-column:auto;aspect-ratio:1.4}#p3 .d{aspect-ratio:1.9}
-.cards{padding:0 var(--m);gap:10px}
-.slots{display:flex;flex-wrap:wrap;gap:0 18px;align-self:stretch;margin-top:20px;border-bottom:1px solid var(--l)}.slots li{border:0}
-#p5 .bot{height:auto;width:62%;margin:-26vw auto 0}
-.en{aspect-ratio:1.9}.mk{display:none}
-.jobs{grid-template-columns:1fr 1fr}.jobs li{padding:22px 16px}.jobs li:nth-child(3){padding-left:0;border-left:0}.jobs li:nth-child(n+3){border-top:1px solid var(--l)}
-#p6{padding-top:60px}#p6 h2{margin-bottom:26px}.son{padding-block:30px 50px}
+.ad{grid-template-columns:1fr auto}.ad p{grid-column:1/-1;grid-row:2}
+.nav{grid-template-columns:repeat(3,1fr)}.nav a{height:clamp(130px,26vw,240px)}
+.sk{grid-template-columns:repeat(3,1fr)}.sk figure{height:clamp(210px,46vw,430px)}
+.dm,.up,#p2{grid-template-columns:minmax(0,1fr)}
+.up{gap:34px}
+#p2 .eld{height:58vw}
+.bos{grid-template-columns:1fr 1fr}.bos figure{height:clamp(270px,76vw,680px)}.bos .kes{inset:0}
+.yer{grid-template-columns:1fr 1fr}.yer>div{grid-column:1/-1;margin-bottom:8px}
+.ik{grid-template-columns:1fr 1fr}.ik>span{display:none}.bot{bottom:-9%}
+.jobs{grid-template-columns:1fr 1fr}
+.zl img{width:calc(var(--w)*clamp(.34px,.1vw,.8px))}
 }
-@media(max-width:560px){
-.nav{grid-template-columns:repeat(2,1fr)}
-#p2 [class^=q]{grid-column:span 2}
-.sk{display:grid;grid-template-columns:1fr 1fr;gap:22px 14px;padding:24px var(--m) 18px;background:#5a1a20}.line{display:contents}.line figure{padding:0;display:flex;flex-direction:column;justify-content:flex-end}.line img{height:42vw}.iki figure:last-child{grid-column:1/-1}
-.jobs{grid-template-columns:1fr}.jobs li{padding:20px 0;border:0}.jobs li+li{border-top:1px solid var(--l)}
+@media(max-width:600px){
+.hero{height:54svh}
+.ad{grid-template-columns:1fr}.ad h1{font-size:10.6vw}.ad p{grid-row:auto}.zar{justify-self:start}
+.nav,.sk{grid-template-columns:1fr 1fr}.nav a{height:38vw}.sk figure{height:62vw}
+.ik,.jobs{grid-template-columns:1fr}
+.bos figcaption{padding-inline:14px}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.nav img{transition:none}.kart{transform:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.zl img{animation:none}.gec{display:none}.nav a>img,.sk img,.bos img,.zar{transition:none}.kart{transform:none}}
 </style>
 </head>
 <body>
-<header class="b kapak">
-  <div class="hero"><img src="img/kapak.webp" width="2560" height="827" fetchpriority="high" alt="Dice Masters: silindir şapkalı, zar kafalı kurpiye kartları karıştırıyor, çevresinde on süslü zar havada duruyor"></div>
+<header>
+  <div class="hero"><img class="f" src="img/kapak.webp" width="2560" height="827" fetchpriority="high" alt="Dice Masters: silindir şapkalı, zar kafalı kurpiye kartları karıştırıyor, çevresinde on süslü zar havada duruyor"><div class="gec" aria-hidden="true"><i><img src="img/perde.webp" alt="" fetchpriority="high"></i><i><img src="img/perde.webp" alt=""></i></div></div>
   <div class="ad"><h1>Numan Yılmaz</h1><p>Oyun yapıyorum: karakterini, dünyasını, arayüzünü. Endüstriyel tasarım okuyorum, Unreal Engine’de çalışıyorum.</p>
-    <button class="zar" id="zar"><span class="pip" data-n="5"></span><span id="zart" aria-live="polite">Zarı at</span></button></div>
-  <nav class="nav" aria-label="Paftalar" id="nav"></nav>
+    <button class="zar" id="zar"><span class="pip" data-n="5" aria-hidden="true"></span><span id="zart" aria-live="polite">Zarı at</span></button></div>
+  <nav class="nav" aria-label="Bölümler" id="nav"></nav>
 </header>
 
 <main>
-<section class="b" id="p1">
-  <figure class="h"><img src="img/kasa.webp" width="1100" height="681" alt="Kırmızı silindir şapkalı rakibin yakın çekimi: zar kafasının yüzü iskambil kâğıdından kapılarla açılıyor"></figure>
-  <div class="t">
-    <h2 class="film" id="logo"><picture><source media="(prefers-reduced-motion:reduce)" srcset="img/logo.webp"><img src="img/film.webp" width="640" height="360" alt="Dice Masters"></picture></h2>
-    <p class="lead" style="margin-top:1em">Yalnız gece ortaya çıkan bir kumarhanede, dört kişiye kadar kasaya karşı oynanan bir zar roguelike’ı.</p>
-    <ul class="meta"><li>Unreal Engine</li><li>2–4 kişi online co-op</li><li>Oynanabilir demo hazır</li></ul>
+<section id="p1">
+  <div class="dm">
+    <figure id="film"><img class="f" src="img/kapsul.webp" width="1232" height="706" alt="Dice Masters’ın Steam görseli: oyunun logosu, zar kafalı kurpiye ve önde büyük süslü zarlar"></figure>
+    <div><h2>Dice Masters</h2><p class="big" style="margin-top:.8em">Yalnız gece ortaya çıkan bir kumarhanede, dört kişiye kadar kasaya karşı oynanan bir zar roguelike’ı.</p>
+    <ul class="et"><li>Unreal Engine</li><li>2–4 kişi online co-op</li><li>Oynanabilir demo hazır</li></ul></div>
   </div>
-  <figure class="a"><img src="img/b-vip.webp" width="400" height="687" loading="lazy" alt="Kırmızı tüylü şapkalı, gözleri zar olan süslü rakip"></figure>
-  <figure class="c"><img src="img/b-goz.webp" width="400" height="687" loading="lazy" alt="Beyaz zar kafasında diyafram gibi açılan turkuaz tek göz"></figure>
-  <figure class="d"><img src="img/b-saat.webp" width="400" height="687" loading="lazy" alt="Mor silindir şapkalı, çok yüzlü mekanik zar kafalı rakip"></figure>
-  <figure class="e" id="gecis"><picture><source media="(prefers-reduced-motion:reduce)" srcset="img/kurpiye.webp"><img src="img/gecis.webp" width="640" height="360" loading="lazy" alt="Oyundaki sahne geçişleri: kırmızı perde ve rulet çarklı kapı kapanıp açılıyor, arkada kurpiye masanın başında"></picture></figure>
-  <div class="k"><span>Dice Masters</span><span>Karakterler ve sahne</span><span></span></div>
-</section>
-
-<section class="b" id="p2">
-  <div class="t"><h2 style="font-size:max(38px,calc(var(--u)*4))">Her zar ayrı bir eşya</h2><p style="margin-top:.8em">Kendi modeli, kendi efekti, kendi kartı var. Kırılınca kendi malzemesinden parçalar saçıyor.</p></div>
-  <figure class="h"><img src="img/bomba2.webp" width="800" height="599" loading="lazy" alt="Bomba zarının köşesi: yanan fitilin altın yuvası, kabartma kurukafa ve kor çatlaklar"></figure>
-  <figure class="w"><img src="img/ayna.webp" width="1000" height="525" loading="lazy" alt="Karakter seçimi: ışıklı aynada zar kafalı oyuncu, raflarda eldivenler ve zarlar"></figure>
-  <figure class="q1"><img src="img/z-kritik.webp" width="480" height="480" loading="lazy" alt="Kırmızı simli yirmi yüzlü zar"></figure>
-  <figure class="q2"><img src="img/y-lanet.webp" width="480" height="480" loading="lazy" alt="Silindir şapkalı kurukafalı altın yüzük"></figure>
-  <figure class="q3"><img src="img/z-sarhos.webp" width="480" height="480" loading="lazy" alt="Bardak kulplu, turuncu saydam zar"></figure>
-  <figure class="q4"><img src="img/y-kardes.webp" width="480" height="480" loading="lazy" alt="Turkuaz taşlı, taç biçimli yüzük"></figure>
-  <div class="k"><span>Dice Masters</span><span>Zarlar, yüzükler ve karakter seçimi</span><span></span></div>
-</section>
-
-<section class="b" id="p3">
-  <figure class="h"><img src="img/ada.webp" width="1600" height="832" loading="lazy" alt="ChimeraPunk adasının havadan görünüşü: orman, tepeler, deniz feneri ve radyo kulesi"></figure>
-  <div class="t"><h2>ChimeraPunk</h2><p style="margin-top:.8em">12 robotluk bir battle royale. Dışarısı boyanmış gibi yumuşak bir ada, içerisi kalın çizgili bir çizgi roman.</p></div>
-  <figure class="a"><img src="img/cayir.webp" width="1600" height="900" loading="lazy" alt="Mor çiçekli çayır, yuvarlak ağaçlar ve büyük bulutlar"></figure>
-  <figure class="c"><img src="img/lobi.webp" width="1100" height="619" loading="lazy" alt="Kubbeli büyük lobi, iki yanda turkuaz ışıklı tanklar"></figure>
-  <figure class="d"><img src="img/orman.webp" width="1200" height="675" loading="lazy" alt="Adanın ormanı: ışık alan yuvarlak ağaçlar ve arkada dağ"></figure>
-  <div class="k"><span>ChimeraPunk</span><span>Arazi ve mekânlar, Unreal Engine 5.7 ve C++</span><span></span></div>
-</section>
-
-<section class="b" id="p4">
-  <div class="sk">
-    <div class="line">
-      <figure style="--a:0.729"><img src="img/tekteker.webp" width="510" height="700" loading="lazy" alt="Tekteker: tek büyük tekerlek üstünde, yarı kapalı sarı gözlü yıpranmış robot"><figcaption>Tekteker</figcaption></figure>
-      <figure style="--a:0.901"><img src="img/piksel.webp" width="603" height="669" loading="lazy" alt="Piksel: nane yeşili, oyun konsolu yüzlü robot"><figcaption>Piksel</figcaption></figure>
-      <figure style="--a:1.255"><img src="img/samuray.webp" width="601" height="479" loading="lazy" alt="Samuray: kırmızı zırhlı, hilal boynuzlu, katana tutan robot"><figcaption>Samuray</figcaption></figure>
-      <figure style="--a:0.786"><img src="img/denizalti.webp" width="484" height="616" loading="lazy" alt="Denizaltı: yuvarlak lombozlu, yengeç bacaklı lacivert robot"><figcaption>Denizaltı</figcaption></figure>
-    </div>
-    <div class="line iki">
-      <figure style="--a:0.882"><img src="img/kukla.webp" width="590" height="669" loading="lazy" alt="Kukla: çarpışma testi mankeni gibi sarı siyah robot"><figcaption>Kukla</figcaption></figure>
-      <figure style="--a:1.055"><img src="img/filiz.webp" width="577" height="547" loading="lazy" alt="Filiz: tek yeşil gözlü, sırtında çiçekli saksı taşıyan robot"><figcaption>Filiz</figcaption></figure>
-      <figure style="--a:0.994"><img src="img/koza.webp" width="790" height="795" loading="lazy" alt="Koza: yarı saydam kabuklu, iki dev tekerlekli robot"><figcaption>Koza</figcaption></figure>
-    </div>
+  <div class="bos" id="bos">
+    <figure style="--b:#e0212f"><div class="kes"><img src="img/hile.webp" width="736" height="1502" loading="lazy" alt="Üçkağıtçı: kırmızı şapkalı, zar yüzünde iskambil kapıları açılan rakip"></div><figcaption>Üçkağıtçı</figcaption></figure>
+    <figure style="--b:#0fa596"><div class="kes"><img src="img/goz.webp" width="735" height="1502" loading="lazy" alt="Tek Göz: zar yüzünde diyafram gibi açılan turkuaz göz, turkuaz yelek"></div><figcaption>Tek Göz</figcaption></figure>
+    <figure style="--b:#2a0f0a"><div class="ort"><img class="f" src="img/kont.webp" width="1100" height="1375" loading="lazy" alt="Kara Elmas Kontu: tüylü şapkalı, kürk yakalı rakip, arkasında kadeh kulesi" style="object-position:50% 30%"></div><figcaption>Kara Elmas Kontu</figcaption></figure>
+    <figure style="--b:#141c4a"><div class="ort"><img class="f" src="img/firtina.webp" width="1000" height="1000" loading="lazy" alt="Fırtına Şefi’nin kafası: lacivert, dişlileri görünen, şimşekli mekanik zar" style="object-position:62% 50%"></div><figcaption>Fırtına Şefi</figcaption></figure>
   </div>
-  <div class="t"><h2 style="font-size:max(38px,calc(var(--u)*4))">Robotunu parça parça yükselt</h2><p style="margin-top:.8em">Her kart tek bir parçayı güçlendirir. Rengi ve şekli parçayı, çerçevesi nadirliğini söyler. Bazı kartlar parçayı evrimleştirir.</p></div>
-  <div class="cards"><span class="kart"><img src="img/k1.webp" width="412" height="612" loading="lazy" alt="Kafa kartı: Nişan, kristal çerçeve"></span><span class="kart"><img src="img/k2.webp" width="412" height="612" loading="lazy" alt="Sol kol kartı: Delme, evrim hazır"></span><span class="kart"><img src="img/k3.webp" width="412" height="612" loading="lazy" alt="Bacak kartı: Koşu, altın çerçeve"></span></div>
-  <ul class="slots" aria-label="Yükseltilebilen parçalar"><li>Kafa</li><li>Sol kol</li><li>Sağ kol</li><li>Gövde</li><li>Bacaklar</li></ul>
-  <div class="k"><span>ChimeraPunk</span><span>Skinler ve yükseltme sistemi</span><span></span></div>
 </section>
 
-<section class="b" id="p5">
-  <figure class="h"><img src="img/sehir.webp" width="2200" height="1238" loading="lazy" alt="Sis içindeki terk edilmiş fabrika şehri, tek tük ışığı yanan kuleler"></figure>
-  <div class="t"><h2>İkiz Devre</h2><p style="margin-top:.8em">Terk edilmiş bir fabrika şehirde iki özdeş robot. İki kişilik online co-op bulmaca ve aksiyon: makinelerin içine girip onları kontrol ediyorsunuz.</p></div>
-  <div class="mk"><img src="img/d3.webp" width="409" height="438" loading="lazy" alt="Paletli, önü kepçeli çöp makinesi düşman"></div>
-  <figure class="en"><img src="img/hurda.webp" width="1200" height="631" loading="lazy" alt="Robot arkadan, hurdalığın yırtık duvarından sisli şehre bakıyor"></figure>
-  <div class="bot"><img src="img/b01.webp" width="410" height="526" loading="lazy" alt="Ekran yüzlü, dört ayaklı küçük mavi gri robot"></div>
-  <div class="k"><span>İkiz Devre</span><span>Prototip, hedef Steam demosu</span><span></span></div>
+<section id="p2">
+  <div class="in"><h2>Her zar ayrı bir eşya</h2><p class="big" style="margin-top:.7em">Kendi modeli, kendi efekti, kendi kartı var. Kırılınca kendi malzemesinden parçalar saçıyor.</p><div class="zl" id="zl"></div></div>
+  <figure class="eld"><img class="f" src="img/eldiven.webp" width="1040" height="800" loading="lazy" alt="Kırmızı kadife raflarda renk renk eldivenler ve yüzükler" style="position:absolute;inset:0"></figure>
 </section>
 
-<section class="b" id="p6">
-  <h2>Jam’de ne yaparım</h2>
+<section id="p3">
+  <div class="ada"><img class="f" src="img/ada.webp" width="1600" height="832" loading="lazy" alt="ChimeraPunk adasının havadan görünüşü: orman, tepeler, deniz feneri ve radyo kulesi"></div>
+  <div class="yer"><div><h2>ChimeraPunk</h2><p class="big" style="margin-top:.7em">12 robotluk bir battle royale. Dışarısı boyanmış gibi yumuşak bir ada, içerisi kalın çizgili bir çizgi roman.</p></div>
+  <figure><img class="f" src="img/cayir.webp" width="1600" height="900" loading="lazy" alt="Mor çiçekli çayır, yuvarlak ağaçlar ve büyük bulutlar"></figure>
+  <figure><img class="f" src="img/kaya.webp" width="1430" height="804" loading="lazy" alt="Kum tepesinde yuvarlak kayalar, arkada dağ ve bulutlar"></figure></div>
+</section>
+
+<section id="p4">
+  <div class="sk" id="sk"></div>
+  <div class="up in"><div><h2>Robotunu parça parça yükselt</h2><p style="margin-top:1em">Her kart tek bir parçayı güçlendirir. Rengi ve şekli parçayı, çerçevesi nadirliğini söyler. Bazı kartlar parçayı evrimleştirir.</p>
+  <ul class="et" aria-label="Yükseltilebilen parçalar"><li>Kafa</li><li>Sol kol</li><li>Sağ kol</li><li>Gövde</li><li>Bacaklar</li></ul></div>
+  <div class="cards"><span class="kart"><img src="img/k1.webp" width="412" height="612" loading="lazy" alt="Kafa kartı: Nişan, kristal çerçeve"></span><span class="kart"><img src="img/k2.webp" width="412" height="612" loading="lazy" alt="Sol kol kartı: Delme, evrim hazır"></span><span class="kart"><img src="img/k3.webp" width="412" height="612" loading="lazy" alt="Bacak kartı: Koşu, altın çerçeve"></span></div></div>
+</section>
+
+<section id="p5">
+  <div class="sis"><img class="f" src="img/sehir.webp" width="2200" height="1238" loading="lazy" alt="Sis içindeki terk edilmiş fabrika şehri">
+    <h2><img src="img/ikizlogo.webp" loading="lazy" alt="İkiz Devre"></h2>
+    <img class="mk" src="img/d3.webp" width="409" height="438" loading="lazy" alt="Paletli, önü kepçeli çöp makinesi düşman">
+    <img class="bot" src="img/b01.webp" width="410" height="526" loading="lazy" alt="Ekran yüzlü, dört ayaklı küçük mavi gri robot"></div>
+  <div class="ik in"><div><p class="big">Terk edilmiş bir fabrika şehirde iki özdeş robot. İki kişilik online co-op bulmaca ve aksiyon: makinelerin içine girip onları kontrol ediyorsunuz.</p><ul class="et"><li>Prototip</li><li>Hedef: Steam demosu</li></ul></div>
+  <figure><img class="f" src="img/hurda.webp" width="1200" height="631" loading="lazy" alt="Robot arkadan, hurdalığın yırtık duvarından sisli şehre bakıyor"></figure><span></span></div>
+</section>
+
+<section id="p6">
+  <div class="in"><h2>Jam’de ne yaparım</h2>
   <ul class="jobs">
-    <li><h3>Fikir ve mekanik</h3><p>Temadan tek cümlelik bir fikre inip onu oynanabilir en küçük hâline indiririm.</p></li>
-    <li><h3>Karakter ve dünya</h3><p>Siluetinden tanınan karakterler ve yaşadıkları mekânlar.</p></li>
-    <li><h3>Arayüz</h3><p>Bir bakışta okunan HUD, menü ve kartlar.</p></li>
-    <li><h3>Kurulum ve fragman</h3><p>Sahneyi ve oynanışı Unreal’da kurarım, fragmanı çekip kurgularım.</p></li>
-  </ul>
-  <div class="son"><p class="soft">Unreal Engine 5.7, C++, Blueprint, Blender, Claude</p><div><a class="btn" href="https://www.instagram.com/ney.works/">@ney.works</a><a class="btn" href="https://www.instagram.com/chimerapunk/">@chimerapunk</a></div></div>
+    <li style="--b:#e0212f"><h3>Fikir ve mekanik</h3><p>Temadan tek cümlelik bir fikre inip onu oynanabilir en küçük hâline indiririm.</p></li>
+    <li style="--b:#0fa596"><h3>Karakter ve dünya</h3><p>Siluetinden tanınan karakterler ve yaşadıkları mekânlar.</p></li>
+    <li style="--b:#ffc629"><h3>Arayüz</h3><p>Bir bakışta okunan HUD, menü ve kartlar.</p></li>
+    <li style="--b:#2456e6"><h3>Kurulum ve fragman</h3><p>Sahneyi ve oynanışı Unreal’da kurarım, fragmanı çekip kurgularım.</p></li>
+  </ul></div>
+  <div class="son"><p>Unreal Engine 5.7, C++, Blueprint, Blender, Claude</p><div><a class="btn" href="https://www.instagram.com/ney.works/">@ney.works</a><a class="btn" href="https://www.instagram.com/chimerapunk/">@chimerapunk</a></div></div>
 </section>
 </main>
 <script>
-{const N=[['Dice Masters','kurpiye'],['Zarlar ve yüzükler','z-kritik'],['ChimeraPunk adası','ada'],['Skinler ve yükseltme','k2nav'],['İkiz Devre','hurda'],['Jam’de ne yaparım','menu']];
+{const $=i=>document.getElementById(i);
+const N=[['Dice Masters','hile','#e0212f','',78],['Zarlar','z-d20','#ffc629','#15120f',66],['ChimeraPunk','cayir','#2f7d32','',0],['Skinler','kukla','#2456e6','',62],['İkiz Devre','b01','#8fb3c0','#15120f',52],['Jam’de ne yaparım','z-cuha','#15120f','',58]];
 const pip=n=>`<span class="pip" data-n="${n}" aria-hidden="true">${'<i></i>'.repeat(9)}</span>`;
-const nav=document.getElementById('nav');nav.innerHTML=N.map(([t,f],i)=>`<a href="#p${i+1}"><img src="img/${f}.webp" alt=""><span class="n">${pip(i+1)}${t}</span></a>`).join('');
-document.querySelectorAll('.k').forEach((k,i)=>k.lastElementChild.innerHTML=`Pafta ${i+1}/6 ${pip(i+1)}`);
-const z=document.getElementById('zar'),d=z.querySelector('.pip'),t=document.getElementById('zart'),A=[...nav.children];d.innerHTML='<i></i>'.repeat(9);d.setAttribute('aria-hidden','true');
-document.querySelectorAll('.kart').forEach(c=>{const box=()=>c.offsetParent.getBoundingClientRect();c.addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;const b=box(),x=Math.min(1,Math.max(0,(e.clientX-b.left-c.offsetLeft)/c.offsetWidth)),y=Math.min(1,Math.max(0,(e.clientY-b.top-c.offsetTop)/c.offsetHeight));c.classList.add('on');c.style.cssText=`--rx:${(.5-y)*22}deg;--ry:${(x-.5)*26}deg;--mx:${x*100}%;--my:${y*100}%`});c.addEventListener('pointerleave',()=>{c.classList.remove('on');c.style.setProperty('--rx','0deg');c.style.setProperty('--ry','0deg')})});
-let last=0,busy=false;z.onclick=()=>{if(busy)return;busy=true;t.textContent='Dönüyor';let k=0,n;const go=()=>{do{n=1+Math.floor(Math.random()*6)}while(n===+d.dataset.n||(k===9&&n===last));d.dataset.n=n;A.forEach((a,i)=>a.classList.toggle('on',i===n-1));if(k++<9)return setTimeout(go,60+k*16);last=n;t.textContent=n+' geldi';setTimeout(()=>{document.getElementById('p'+n).scrollIntoView();busy=false;setTimeout(()=>t.textContent='Yeniden at',900)},700)};go()}}
+const nav=$('nav');nav.innerHTML=N.map(([t,f,b,c,w],i)=>`<a href="#p${i+1}" style="--b:${b};--w:${w}%${c?';--c:'+c:''}"><img ${w?'':'class="f"'} src="img/${f}.webp" alt=""><span class="n">${pip(i+1)}${t}</span></a>`).join('');
+$('zl').innerHTML=[['d20',362,'Kırmızı simli yirmi yüzlü zar'],['d100',350,'Yüz yüzlü altın çerçeveli zar'],['rulet',295,'Rulet işlemeli zar'],['saat',306,'Madalyonlu gri zar'],['d12',345,'Kurukafalı lacivert on iki yüzlü zar'],['cuha',286,'Yeşil çuhalı, altın köşeli zar'],['yildiz',208,'Takımyıldızlı zar'],['cam',208,'Saydam cam zar'],['sarhos',162,'Turuncu saydam zar'],['d8',162,'Pusula işlemeli altın zar']].map(([f,w,a],i)=>`<img src="img/z-${f}.webp" style="--w:${w};--d:${-i*1.3}s" loading="lazy" alt="${a}">`).join('');
+$('sk').innerHTML=[['Kukla','kukla','#2456e6','','çarpışma testi mankeni gibi sarı siyah robot'],['Piksel','piksel','#ff5a86','','nane yeşili, oyun konsolu yüzlü robot'],['Denizaltı','denizalti','#ffc629','#15120f','yuvarlak lombozlu, yengeç bacaklı lacivert robot'],['Filiz','filiz','#17924f','','tek yeşil gözlü, sırtında çiçekli saksı taşıyan robot'],['Tekteker','tekteker','#ff7a2f','#15120f','tek büyük tekerlek üstünde, yarı kapalı sarı gözlü robot'],['Koza','koza','#bba4ff','#15120f','yarı saydam kabuklu, iki dev tekerlekli robot']].map(([n,f,b,c,a])=>`<figure style="--b:${b}${c?';--c:'+c:''}"><img src="img/${f}.webp" loading="lazy" alt="${n}: ${a}"><figcaption>${n}</figcaption></figure>`).join('');
+const z=$('zar'),d=z.querySelector('.pip'),t=$('zart'),A=[...nav.children],sakin=matchMedia('(prefers-reduced-motion:reduce)');d.innerHTML='<i></i>'.repeat(9);
+
+/* oyundaki perde ve rulet kapısı: iki yarım, yalnız transform */
+const hazir={};for(const n of['perde','kapi']){const g=new Image();g.onload=()=>hazir[n]=1;g.src=`img/${n}.webp`}
+const kur=(yer,n)=>{const e=document.createElement('div');e.className='gec';e.innerHTML=`<i><img src="img/${n}.webp" alt=""></i><i><img src="img/${n}.webp" alt=""></i>`;yer.append(e);return Promise.all([...e.querySelectorAll('img')].map(g=>g.decode().catch(()=>{}))).then(()=>e)};
+const acik=(n,s)=>n==='perde'?`scaleX(.02)`:`translateX(${s*101}%)`;
+const oyna=(e,n,ac)=>Promise.all([...e.children].map((k,i)=>{const o={transform:acik(n,i?1:-1)},c={transform:'none'};return k.animate(ac?[c,o]:[o,c],{duration:ac?900:620,easing:ac?'cubic-bezier(.6,0,.2,1)':'cubic-bezier(.5,0,.3,1)',fill:'both'}).finished}));
+let sira=0,mesgul=false;
+const git=async id=>{const h=$(id),n=['perde','kapi'][sira++%2];if(sakin.matches||!hazir[n]||mesgul){h.scrollIntoView();return}
+mesgul=true;const e=await kur(document.body,n);e.classList.add('go');await oyna(e,n,false);h.scrollIntoView({behavior:'instant'});await new Promise(r=>setTimeout(r,180));await oyna(e,n,true);e.remove();mesgul=false};
+nav.addEventListener('click',e=>{const a=e.target.closest('a');if(!a||e.metaKey||e.ctrlKey)return;e.preventDefault();history.replaceState(null,'',a.hash);git(a.hash.slice(1))});
+
+/* kartlar ve rakipler fareye bakar */
+document.querySelectorAll('.kart').forEach(c=>{c.addEventListener('pointermove',e=>{if(e.pointerType==='touch'||sakin.matches)return;const b=c.offsetParent.getBoundingClientRect(),x=Math.min(1,Math.max(0,(e.clientX-b.left-c.offsetLeft)/c.offsetWidth)),y=Math.min(1,Math.max(0,(e.clientY-b.top-c.offsetTop)/c.offsetHeight));c.classList.add('on');c.style.cssText=`--rx:${(.5-y)*22}deg;--ry:${(x-.5)*26}deg;--mx:${x*100}%;--my:${y*100}%`});c.addEventListener('pointerleave',()=>{c.classList.remove('on');c.style.setProperty('--rx','0deg');c.style.setProperty('--ry','0deg')})});
+$('bos').addEventListener('pointermove',e=>{if(e.pointerType!=='touch'&&!sakin.matches)$('bos').style.setProperty('--px',(e.clientX/innerWidth-.5)*22+'px')});
+
+let last=0,busy=false;z.onclick=()=>{if(busy||mesgul)return;busy=true;t.textContent='Dönüyor';let k=0,n;const go=()=>{do{n=1+Math.floor(Math.random()*6)}while(n===+d.dataset.n||(k===9&&n===last));d.dataset.n=n;A.forEach((a,i)=>a.classList.toggle('on',i===n-1));if(k++<9)return setTimeout(go,60+k*16);last=n;t.textContent=n+' geldi';setTimeout(async()=>{await git('p'+n);busy=false;t.textContent='Yeniden at'},600)};go()}}
 </script>
 </body>
 </html>
