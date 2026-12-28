@@ -57,11 +57,11 @@ section{position:relative;scroll-margin-top:0}
 
 /* zeminler */
 #p1{color:#fff6e4;background:linear-gradient(90deg,#24030ad9,#24030a8c 60%,#24030ab3),radial-gradient(60% 46% at 50% 0,#ff7a5c70,#0000 75%),url(img/kadife.webp) center/cover,#8f1022;background-blend-mode:normal,screen,hard-light}
-#p6{color:#fff6e4;background:linear-gradient(#1a0206c7,#1a02068c 45%,#1a020666 70%,#1a0206),radial-gradient(56% 50% at 50% 62%,#ff8a6470,#0000 75%),url(img/kadife.webp) center/cover,#8f1022;background-blend-mode:normal,screen,hard-light}
-footer{color:#fff6e4;background:#1a0206}
-#p2{color:#fff6e4;background:radial-gradient(70% 62% at 50% 56%,#5fdc8c66,#0000 78%),linear-gradient(#04200fd9,#0000 34%,#0000 72%,#04200fcc),url(img/cuha.webp) 0 0/420px,#177a45;background-blend-mode:screen,normal,overlay;overflow:hidden}
-#p2::after{content:"";position:absolute;z-index:0;left:50%;bottom:-6%;width:118%;aspect-ratio:2.3;translate:-50% 0;border-radius:50%;border:3px solid #e9bd5a80;box-shadow:inset 0 0 0 14px #0000,inset 0 0 0 16px #e9bd5a4d;pointer-events:none}
-#p3{color:#fff6e4;background:radial-gradient(60% 90% at 18% 0,#ff9a3c8c,#0000 70%),linear-gradient(100deg,#0000 30%,#0b0a09b3),url(img/pas.webp) center/cover #1c1812}
+#p2{color:#fff6e4;background:linear-gradient(#1a0206c7,#1a02068c 45%,#1a020666 70%,#1a0206),radial-gradient(56% 50% at 50% 62%,#ff8a6470,#0000 75%),url(img/kadife.webp) center/cover,#8f1022;background-blend-mode:normal,screen,hard-light}
+footer{color:#fff6e4;background:linear-gradient(#0a1220,#05080f)}
+#p3{color:#fff6e4;background:radial-gradient(70% 62% at 50% 56%,#5fdc8c66,#0000 78%),linear-gradient(#04200fd9,#0000 34%,#0000 72%,#04200fcc),url(img/cuha.webp) 0 0/420px,#177a45;background-blend-mode:screen,normal,overlay;overflow:hidden}
+#p3::after{content:"";position:absolute;z-index:0;left:50%;bottom:-6%;width:118%;aspect-ratio:2.3;translate:-50% 0;border-radius:50%;border:3px solid #e9bd5a80;box-shadow:inset 0 0 0 14px #0000,inset 0 0 0 16px #e9bd5a4d;pointer-events:none}
+#p4{color:#fff6e4;background:radial-gradient(60% 90% at 18% 0,#ff9a3c8c,#0000 70%),linear-gradient(100deg,#0000 30%,#0b0a09b3),url(img/pas.webp) center/cover #1c1812}
 .ust{color:#0d2b45;--v:#0b5a8e;background:url(img/gok.webp) 50% 0/cover #93d2f5}
 .yer{background:url(img/gok.webp) 50% 100%/cover #cdeefb}
 
@@ -93,6 +93,7 @@ footer{color:#fff6e4;background:#1a0206}
 .sk{display:grid;grid-template-columns:repeat(12,1fr)}
 .sk figure{grid-column:span 3;background:var(--t) center/cover;color:#fff;height:clamp(280px,30vw,540px);display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:20px 8px 18px;overflow:hidden}
 .sk figure:nth-child(-n+3){grid-column:span 4;height:clamp(340px,43vw,820px)}.sk figure:nth-child(-n+3) figcaption{font-size:clamp(24px,2.7vw,50px)}
+.sk figure:nth-child(n+8){grid-column:span 4;height:clamp(300px,34vw,640px)}
 .sk img{width:auto;height:auto;max-width:94%;max-height:84%;object-fit:contain;transition:scale .35s cubic-bezier(.2,.9,.3,1.3);transform-origin:50% 100%}
 .sk figure::before{content:"";position:absolute;inset:auto 0 0;height:38%;background:linear-gradient(#0000,#000000bf)}.sk img,.sk figcaption{position:relative}.sk img{filter:drop-shadow(0 14px 14px #0007)}
 .sk figure:hover img{scale:1.08}
@@ -153,9 +154,9 @@ footer{color:#fff6e4;background:#1a0206}
 }
 @media(max-width:600px){
 .hero{height:54svh}
-.ada{height:76vw}.ada h3{top:12px;font-size:6.6vw}#p2::after{width:240%}.bas h2{font-size:10.4vw}.bas dl div{grid-template-columns:5.2em minmax(0,1fr)}
+.ada{height:76vw}.ada h3{top:12px;font-size:6.6vw}#p3::after{width:240%}.bas h2{font-size:10.4vw}.bas dl div{grid-template-columns:5.2em minmax(0,1fr)}
 .ad h1{font-size:10.1vw}
-.nav,.bos{grid-template-columns:1fr 1fr}.bos.d6 figure{height:88vw}.nav a{height:38vw;grid-column:auto}.sk figure,.sk figure:nth-child(-n+3){grid-column:span 6;height:62vw}.sk figure:first-child,.sk figure:nth-child(2),.sk figure:nth-child(3){grid-column:1/-1;height:98vw}.uc3{grid-template-columns:1fr 1fr}.uc3 figure:last-child{grid-column:1/-1;padding-top:46px}.uc3 figure:last-child::before{left:50%;top:22px;rotate:90deg}
+.nav,.bos{grid-template-columns:1fr 1fr}.bos.d6 figure{height:88vw}.nav a{height:38vw;grid-column:auto}.sk figure,.sk figure:nth-child(-n+3){grid-column:span 6;height:62vw}.sk figure:nth-child(n+8){grid-column:span 6;height:62vw}.sk figure:last-child,.sk figure:first-child,.sk figure:nth-child(2),.sk figure:nth-child(3){grid-column:1/-1;height:98vw}.uc3{grid-template-columns:1fr 1fr}.uc3 figure:last-child{grid-column:1/-1;padding-top:46px}.uc3 figure:last-child::before{left:50%;top:22px;rotate:90deg}
 .zl{grid-template-columns:1fr 1fr}.ik figure.t{aspect-ratio:2}
 .bos figcaption{padding-inline:14px}
 }
@@ -187,11 +188,15 @@ footer{color:#fff6e4;background:#1a0206}
   </div>
 </section>
 
-<section id="p2"><div class="bas"><div><span class="etk">Dice Masters</span><h2>Zar tasarımlarım</h2></div><div><p>Her biri masada kendi başına duran bir eşya.</p><dl><div><dt>Form</dt><dd>altı yüzlüden yüz yüzlüye</dd></div><div><dt>İşleme</dt><dd>rulet çarkı, kasa kadranı, takımyıldız, pusula</dd></div><div><dt>Malzeme</dt><dd>sim, çuha, kesme cam, içki dolu cam, altın</dd></div></dl></div></div>
+<section id="p2"><div class="bas"><div><span class="etk">Dice Masters</span><h2>Animasyon işlerim</h2></div><div><p>Zar yuvarlanıyor, çatlıyor, şapkasını takıp logoya dönüşüyor.</p><dl><div><dt>Film</dt><dd>oyunun açılışı</dd></div><div><dt>Geçiş</dt><dd>bu sayfada da kapanan perde ve rulet kapısı</dd></div><div><dt>Tepki</dt><dd>fareye dönen, ışığı kayan kartlar</dd></div></dl></div></div>
+  <div class="dm"><figure id="film"><video class="f" src="video/film.mp4" poster="img/kapsul.webp" width="1280" height="720" muted playsinline loop preload="metadata" aria-label="Dice Masters logo filmi: bir zar masaya yuvarlanıyor, çatlıyor, silindir şapkasını takıyor ve oyunun logosuna dönüşüyor"></video></figure></div>
+</section>
+
+<section id="p3"><div class="bas"><div><span class="etk">Dice Masters</span><h2>Zar tasarımlarım</h2></div><div><p>Her biri masada kendi başına duran bir eşya.</p><dl><div><dt>Form</dt><dd>altı yüzlüden yüz yüzlüye</dd></div><div><dt>İşleme</dt><dd>rulet çarkı, kasa kadranı, takımyıldız, pusula</dd></div><div><dt>Malzeme</dt><dd>sim, çuha, kesme cam, içki dolu cam, altın</dd></div></dl></div></div>
   <div class="zl" id="zl"></div>
 </section>
 
-<section id="p3"><div class="bas"><div><span class="etk">ChimeraPunk</span><h2>Robot tasarımlarım</h2></div><div><p>Her robotun malzemesi, yürüyüşü ve huyu ayrı.</p><dl><div><dt>Karakter</dt><dd>kurbağalı tahta araba, konsol kafa, jöleli fanus</dd></div><div><dt>Malzeme</dt><dd>ahşap, bakır, pas, lastik, cam</dd></div><div><dt>Yürüyüş</dt><dd>top, tekerlek, palet, bacak</dd></div></dl></div></div>
+<section id="p4"><div class="bas"><div><span class="etk">ChimeraPunk</span><h2>Robot tasarımlarım</h2></div><div><p>Her robotun malzemesi, yürüyüşü ve huyu ayrı.</p><dl><div><dt>Karakter</dt><dd>kurbağalı tahta araba, konsol kafa, jöleli fanus</dd></div><div><dt>Malzeme</dt><dd>ahşap, bakır, pas, lastik, cam</dd></div><div><dt>Yürüyüş</dt><dd>top, tekerlek, palet, bacak</dd></div></dl></div></div>
   <div class="sk" id="sk"><figure style="--t:url(img/t-bilye.webp)"><img src="img/r-bilye.webp" width="1200" height="1020" loading="lazy" alt="Bilye: altın top üstünde dönen, zırh kabuğu açık robot"><figcaption>Bilye</figcaption></figure>
   <figure style="--t:url(img/t-kurbaga.webp)"><img src="img/r-kurbaga.webp" width="1136" height="1200" loading="lazy" alt="Kurbağa: tahta araba gövdeli, tepesinde yeşil kurbağa oturan robot"><figcaption>Kurbağa</figcaption></figure>
   <figure style="--t:url(img/t-fanus.webp)"><img src="img/r-fanus.webp" width="1091" height="1200" loading="lazy" alt="Fanus: cam kubbesinde yeşil jöle olan bakır robot"><figcaption>Fanus</figcaption></figure>
@@ -199,18 +204,17 @@ footer{color:#fff6e4;background:#1a0206}
   <figure style="--t:url(img/t-zehir.webp)"><img src="img/r-zehir.webp" width="730" height="860" loading="lazy" alt="Zehir: yeşil sıvı tüplü, paletli robot"><figcaption>Zehir</figcaption></figure>
   <figure style="--t:url(img/t-piksel.webp)"><img src="img/r-piksel.webp" width="860" height="781" loading="lazy" alt="Piksel: nane yeşili, oyun konsolu yüzlü robot"><figcaption>Piksel</figcaption></figure>
   <figure style="--t:url(img/t-filiz.webp)"><img src="img/r-filiz.webp" width="749" height="860" loading="lazy" alt="Filiz: tek yeşil gözlü, sırtında çiçekli saksı taşıyan robot"><figcaption>Filiz</figcaption></figure>
-  <figure style="--t:url(img/t-denizalti.webp)"><img src="img/r-denizalti.webp" width="839" height="860" loading="lazy" alt="Denizaltı: yuvarlak lombozlu, dört bacaklı lacivert robot"><figcaption>Denizaltı</figcaption></figure>
   <figure style="--t:url(img/t-koza.webp)"><img src="img/r-koza.webp" width="846" height="860" loading="lazy" alt="Koza: kabuklu, iki dev tekerlekli robot"><figcaption>Koza</figcaption></figure>
   <figure style="--t:url(img/t-tekteker.webp)"><img src="img/r-tekteker.webp" width="828" height="860" loading="lazy" alt="Tekteker: tek büyük tekerlek üstünde, yarı kapalı sarı gözlü robot"><figcaption>Tekteker</figcaption></figure>
   <figure style="--t:url(img/t-kukla.webp)"><img src="img/r-kukla.webp" width="860" height="810" loading="lazy" alt="Kukla: çarpışma testi mankeni gibi sarı siyah robot"><figcaption>Kukla</figcaption></figure></div>
 </section>
 
-<section id="p4"><div class="yuk"><div class="bas"><div><span class="etk">ChimeraPunk</span><h2>Yükseltme sistemim</h2></div><div><p>Robot parça parça güçleniyor, sonunda biçim değiştiriyor.</p><dl><div><dt>Parça</dt><dd>kafa, gövde, sağ kol, sol kol, bacaklar</dd></div><div><dt>Kademe</dt><dd>bakır, altın, kristal ve evrim</dd></div><div><dt>Kart</dt><dd>rengi parçayı, çerçevesi nadirliği söylüyor</dd></div></dl></div></div>
+<section id="p5"><div class="yuk"><div class="bas"><div><span class="etk">ChimeraPunk</span><h2>Yükseltme sistemim</h2></div><div><p>Robot parça parça güçleniyor, sonunda biçim değiştiriyor.</p><dl><div><dt>Parça</dt><dd>kafa, gövde, sağ kol, sol kol, bacaklar</dd></div><div><dt>Kademe</dt><dd>bakır, altın, kristal ve evrim</dd></div><div><dt>Kart</dt><dd>rengi parçayı, çerçevesi nadirliği söylüyor</dd></div></dl></div></div>
   <div class="uc3"><figure><img src="img/r-y1.webp" width="1200" height="1198" loading="lazy" alt="Yükleyici, yükseltmesiz hali"><figcaption>Başlangıç</figcaption></figure><figure><img src="img/r-y2.webp" width="1200" height="1198" loading="lazy" alt="Yükleyici, döner namlulu kol ve kafada radar"><figcaption>Gatling + Radar</figcaption></figure><figure><img src="img/r-y3.webp" width="1200" height="1198" loading="lazy" alt="Yükleyici, balyoz kol, kazan gövde ve zırh plakasıyla en üst hali"><figcaption>Tam evrim</figcaption></figure></div></div>
   <div class="up"><div class="cards"><span class="kart" style="--kg:url(img/k1.webp);--g:.36;--c1:#e27cff;--c2:#ff5fd2;--fo:.18"><b></b><img src="img/k1.webp" width="824" height="1224" loading="lazy" alt="Kafa kartı: Nişan, kristal çerçeve"><i class="isik"></i><i class="folyo"></i><i class="parla"></i></span><span class="kart" style="--kg:url(img/k2.webp)"><b></b><img src="img/k2.webp" width="824" height="1224" loading="lazy" alt="Sol kol kartı: Delme, evrim hazır"><i class="isik"></i><i class="folyo"></i><i class="parla"></i></span><span class="kart" style="--kg:url(img/k3.webp)"><b></b><img src="img/k3.webp" width="824" height="1224" loading="lazy" alt="Bacak kartı: Koşu, altın çerçeve"><i class="isik"></i><i class="folyo"></i><i class="parla"></i></span></div></div>
 </section>
 
-<section id="p5"><div class="ust"><div class="bas"><div><span class="etk">ChimeraPunk ve İkiz Devre</span><h2>Dünya tasarımlarım</h2></div><div><p>Biri güneşli bir ada, öteki terk edilmiş bir fabrika şehri.</p><dl><div><dt>Arazi</dt><dd>orman, kumsal, tepe, hurdalık</dd></div><div><dt>Yapı</dt><dd>deniz feneri, saat kulesi, liman, dev borular</dd></div><div><dt>Hava</dt><dd>güneş, sis, gece</dd></div></dl></div></div></div>
+<section id="p6"><div class="ust"><div class="bas"><div><span class="etk">ChimeraPunk ve İkiz Devre</span><h2>Dünya tasarımlarım</h2></div><div><p>Biri güneşli bir ada, öteki terk edilmiş bir fabrika şehri.</p><dl><div><dt>Arazi</dt><dd>orman, kumsal, tepe, hurdalık</dd></div><div><dt>Yapı</dt><dd>deniz feneri, saat kulesi, liman, dev borular</dd></div><div><dt>Hava</dt><dd>güneş, sis, gece</dd></div></dl></div></div></div>
   <div class="ada"><img class="f" src="img/c-fener.webp" width="1920" height="1080" loading="lazy" alt="ChimeraPunk adası: kırmızı beyaz deniz feneri, pembe ve yeşil yuvarlak ağaçlar, arkada karlı dağ"><h3>ChimeraPunk</h3></div>
   <div class="yer">
   <figure class="g"><img class="f" src="img/c-ada.webp" width="1920" height="1080" loading="lazy" alt="Adanın tamamı havadan: ormanlar, tepeler, kumsal ve iki iskele"></figure>
@@ -229,16 +233,12 @@ footer{color:#fff6e4;background:#1a0206}
   <figure class="t"><img class="f" src="img/i-boru.webp" width="1920" height="1080" loading="lazy" alt="Yırtık çatının altından geçen dev boru, arkada şehir"></figure></div>
   <div class="gece"><img class="f" src="img/i-gece.webp" width="1920" height="1080" loading="lazy" alt="Gece fabrika şehri: karanlık kuleler, tek tük ışıklar, korkulukta iki küçük robot"></div>
 </section>
-
-<section id="p6"><div class="bas"><div><span class="etk">Dice Masters</span><h2>Animasyon işlerim</h2></div><div><p>Zar yuvarlanıyor, çatlıyor, şapkasını takıp logoya dönüşüyor.</p><dl><div><dt>Film</dt><dd>oyunun açılışı</dd></div><div><dt>Geçiş</dt><dd>bu sayfada da kapanan perde ve rulet kapısı</dd></div><div><dt>Tepki</dt><dd>fareye dönen, ışığı kayan kartlar</dd></div></dl></div></div>
-  <div class="dm"><figure id="film"><video class="f" src="video/film.mp4" poster="img/kapsul.webp" width="1280" height="720" muted playsinline loop preload="metadata" aria-label="Dice Masters logo filmi: bir zar masaya yuvarlanıyor, çatlıyor, silindir şapkasını takıyor ve oyunun logosuna dönüşüyor"></video></figure></div>
-</section>
 </main>
 <footer><div class="son"><p>Unreal Engine 5.7, Unity, C++, Blueprint, Blender</p><div><a class="btn" href="https://www.instagram.com/ney.works/">@ney.works</a><a class="btn" href="https://www.instagram.com/chimerapunk/">@chimerapunk</a></div></div></footer>
 <script>
 {const $=i=>document.getElementById(i);
-const N=[['Karakter','hile',`url(img/kadife.webp)`,'#b01428',78],['Zar','z-d20','url(img/cuha.webp)','#177a45',66],['Robot','r-bilye','url(img/t-bilye.webp)','#5a0a14',74],['Yükseltme','r-y3','url(img/celik.webp)','#103a9c',74],['Dünya','c-fener','none','#2f7d32',0],['Animasyon','kapsul','none','#2a0f0a',0]];
-const nav=$('nav');nav.innerHTML=N.map(([t,f,b,c,w],i)=>`<a href="#p${i+1}" style="--t:${b};--b:${c};--w:${w}%${i<2?';--bl:'+(i?'overlay':'hard-light'):''}"><img ${w?'':'class="f"'} src="img/${f}.webp" alt=""><span class="n">${t}</span></a>`).join('');
+const N=[['Karakter','hile',`url(img/kadife.webp)`,'#b01428',78],['Animasyon','kapsul','none','#2a0f0a',0],['Zar','z-d20','url(img/cuha.webp)','#177a45',66],['Robot','r-bilye','url(img/t-bilye.webp)','#5a0a14',74],['Yükseltme','r-y3','url(img/celik.webp)','#103a9c',74],['Dünya','c-fener','none','#2f7d32',0]];
+const nav=$('nav');nav.innerHTML=N.map(([t,f,b,c,w],i)=>`<a href="#p${i+1}" style="--t:${b};--b:${c};--w:${w}%${i%2||i>2?'':';--bl:'+(i?'overlay':'hard-light')}"><img ${w?'':'class="f"'} src="img/${f}.webp" alt=""><span class="n">${t}</span></a>`).join('');
 $('zl').innerHTML=[['d20','Kırmızı simli yirmi yüzlü zar'],['d100','Altın çerçeveli yüz yüzlü zar'],['rulet','Rulet çarklı kırmızı zar'],['saat','Kasa kilidi kadranlı gri zar'],['d12','Kurukafalı lacivert on iki yüzlü zar'],['cuha','Yeşil çuhalı, altın köşeli, fiş noktalı zar'],['yildiz','Takımyıldızlı yirmi yüzlü zar'],['cam','Kesme cam zar'],['sarhos','İçi içki dolu turuncu cam zar'],['d8','Pusula işlemeli altın zar']].map(([f,a],i)=>`<img src="img/z-${f}.webp" style="--d:${-i*1.3}s" loading="lazy" alt="${a}">`).join('');
 const sakin=matchMedia('(prefers-reduced-motion:reduce)');
 
@@ -250,7 +250,7 @@ const oyna=(e,n,ac)=>Promise.all([...e.children].map((k,i)=>{const o={transform:
 let sira=0,mesgul=false;
 
 /* geçişte bölümün kendi parçaları ekrana savrulur */
-const PARCA={1:['u-fis-k','u-as','u-fis-s','u-arka','u-fis-a'],2:['z-d20','u-fis-k','z-rulet','z-saat','u-fis-a','z-d12','z-cuha','u-fis-s','z-yildiz','z-sarhos'],3:['u-cark','r-bilye','u-ganimet','r-kurbaga','r-piksel'],4:['k1','u-ganimet','k2','u-cark','k3'],5:['u-levha','u-disli','u-boru'],6:['u-as','z-d20','u-fis-k','u-arka','z-rulet','u-fis-a']};
+const PARCA={1:['u-fis-k','u-as','u-fis-s','u-arka','u-fis-a'],2:['u-as','z-d20','u-fis-k','u-arka','z-rulet','u-fis-a'],3:['z-d20','u-fis-k','z-rulet','z-saat','u-fis-a','z-d12','z-cuha','u-fis-s','z-yildiz','z-sarhos'],4:['u-cark','r-bilye','u-ganimet','r-kurbaga','r-piksel'],5:['k1','u-ganimet','k2','u-cark','k3'],6:['u-levha','u-disli','u-boru']};
 const savur=async i=>{const L=PARCA[i];if(!L)return;const e=document.createElement('div'),W=innerWidth,H=innerHeight,n=W<700?9:14;e.className='uc';e.setAttribute('aria-hidden','true');const g=[...Array(n)].map((_,k)=>{const m=new Image();m.alt='';m.src=`img/${L[k%L.length]}.webp`;m.style.setProperty('--w',Math.round(Math.min(W,1500)*(.09+.1*((k*37%10)/10))*(W<700?1.9:1))+'px');e.append(m);return m});
 await Promise.race([Promise.all(g.map(m=>m.decode().catch(()=>{}))),new Promise(r=>setTimeout(r,500))]);document.body.append(e);
 await Promise.all(g.map((m,k)=>{const a=k/n*6.283+.4,R=Math.hypot(W,H)*.62,q=.16+.28*((k*7%n)/n),x=W/2,y=H/2,o=(k%2?1:-1)*(200+k*17%160),t=(X,Y,d,s)=>`translate3d(${X}px,${Y}px,0) rotate(${d}deg) scale(${s})`;
