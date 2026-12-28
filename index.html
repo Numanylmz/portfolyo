@@ -71,21 +71,28 @@ section{position:relative;scroll-margin-top:0}
 .yer figure,.ik figure{grid-column:span 2;aspect-ratio:16/10;border-radius:clamp(12px,1.4vw,24px);overflow:hidden}.yer figure.g,.ik figure.g{grid-column:span 4;aspect-ratio:2}.yer figure.y,.ik figure.y{aspect-ratio:auto}.y img.f{position:absolute;inset:0}.ik figure.t{grid-column:1/-1;aspect-ratio:3.1}
 
 /* skinler */
-.sk{display:grid;grid-template-columns:repeat(6,1fr)}
-.sk figure{background:var(--b);color:var(--c,#fff);height:clamp(280px,30vw,540px);display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:20px 8px 18px;overflow:hidden}
-.sk img{width:auto;max-width:94%;max-height:78%;object-fit:contain;transition:scale .35s cubic-bezier(.2,.9,.3,1.3);transform-origin:50% 100%}
+.sk{display:grid;grid-template-columns:repeat(12,1fr)}
+.sk figure{grid-column:span 3;background:var(--b);color:var(--c,#fff);height:clamp(280px,30vw,540px);display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:20px 8px 18px;overflow:hidden}
+.sk figure:nth-child(-n+3){grid-column:span 4;height:clamp(340px,43vw,820px)}.sk figure:nth-child(-n+3) figcaption{font-size:clamp(24px,2.7vw,50px)}
+.sk img{width:auto;height:auto;max-width:94%;max-height:84%;object-fit:contain;transition:scale .35s cubic-bezier(.2,.9,.3,1.3);transform-origin:50% 100%}
 .sk figure:hover img{scale:1.08}
 .sk figcaption{font-weight:900;font-stretch:118%;font-size:clamp(18px,1.6vw,28px);margin-top:.6em;line-height:1}
+.yuk{background:#2456e6;color:#fff;padding:clamp(34px,4.4vw,84px) var(--m) clamp(30px,3.6vw,66px)}
+.yuk h2{font-size:clamp(34px,4.8vw,96px)}
+.uc3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,1.4vw,28px);margin-top:clamp(8px,1vw,20px)}
+.uc3 figure{position:relative;text-align:center}.uc3 img{width:100%;height:auto}
+.uc3 figure+figure::before{content:"";position:absolute;z-index:1;left:calc(clamp(8px,1.4vw,28px)*-.5);top:44%;width:clamp(26px,3.4vw,64px);aspect-ratio:1;translate:-50% -50%;background:var(--sari,#ffc629);clip-path:polygon(0 32%,52% 32%,52% 4%,100% 50%,52% 96%,52% 68%,0 68%)}
+.uc3 figcaption{font-weight:900;font-stretch:118%;font-size:clamp(15px,1.7vw,32px);line-height:1.1;margin-top:.5em}
 .up{background:var(--vio);color:#fff}
 .cards{display:flex;gap:clamp(8px,3vw,60px);justify-content:center}
 .kart{position:relative;flex:0 1 31.5%;max-width:340px;transform-style:preserve-3d;transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) scale(var(--sc,1));transition:transform .45s cubic-bezier(.2,.8,.3,1)}
-.kart.on{--sc:1.07;transition-duration:.08s;z-index:1}
+.kart.on{--sc:1.05;transition-duration:.08s;z-index:1}
 .kart img{width:100%;height:auto}
-.kart{--mx:50%;--my:30%;--h:0}
+.kart{--g:.24;--c1:#ffd23f;--c2:#ffe177;--fo:.1;--mx:50%;--my:30%;--h:0}
 .kart i{position:absolute;inset:0;pointer-events:none;-webkit-mask:var(--kg) 0 0/100% 100%;mask:var(--kg) 0 0/100% 100%}
-.kart .folyo{mix-blend-mode:color-dodge;opacity:calc(.16 + var(--h)*.5);transition:opacity .35s;background:repeating-linear-gradient(115deg,#ff3d6a 0,#ffb03d 7%,#f4ff6a 13%,#4dffc3 20%,#4da6ff 27%,#b06aff 34%,#ff3d6a 40%) var(--mx) var(--my)/260% 260% no-repeat;filter:brightness(.55) saturate(.8)}
+.kart .folyo{mix-blend-mode:color-dodge;opacity:calc(var(--fo) + var(--h)*var(--fo)*2);transition:opacity .35s;background:repeating-linear-gradient(115deg,#ff3d6a 0,#ffb03d 7%,#f4ff6a 13%,#4dffc3 20%,#4da6ff 27%,#b06aff 34%,#ff3d6a 40%) var(--mx) var(--my)/260% 260% no-repeat;filter:brightness(.55) saturate(.8)}
 .kart .isik{mix-blend-mode:soft-light;opacity:calc(.4 + var(--h)*.6);transition:opacity .35s;background:radial-gradient(60% 45% at var(--mx) var(--my),#fff,#fff6 38%,#0000 70%),linear-gradient(calc(100deg + var(--ry)*2),#0006,#0000 45%)}
-.kart .parla{mix-blend-mode:screen;opacity:calc(.22 + var(--h)*.62);transition:opacity .35s;background:linear-gradient(112deg,#fff0 38%,#ffffff1f 44%,#ffffffa8 49%,#ffffff24 53%,#fff0 58%,#ffffff33 62%,#fff0 65%) calc(100% - var(--mx)) 0/300% 100%}
+.kart .parla{opacity:calc(var(--g) + var(--h)*var(--g)*1.2);transition:opacity .3s;background:linear-gradient(105deg,#0000 36%,var(--c1) 46%,#fff 50%,var(--c2) 54%,#0000 64%) calc(100% - var(--mx)) 0/250% 100% no-repeat}
 .kart b{position:absolute;inset:6% 3% -4%;z-index:-1;border-radius:8%;background:#000;filter:blur(22px);opacity:.5;translate:var(--gx,0px) var(--gy,12px)}
 
 /* ikiz */
@@ -122,7 +129,7 @@ section{position:relative;scroll-margin-top:0}
 @media(max-width:999px){
 .ad{grid-template-columns:1fr;gap:12px}
 .nav{grid-template-columns:repeat(6,1fr)}.nav a{height:clamp(130px,26vw,240px);grid-column:span 2}.nav a:nth-child(n+4){grid-column:span 3}
-.sk{grid-template-columns:repeat(3,1fr)}.sk figure{height:clamp(210px,46vw,430px)}
+.sk figure{height:clamp(190px,36vw,430px)}
 .bos{grid-template-columns:repeat(3,1fr)}.bos figure{height:clamp(230px,62vw,600px)}.bos.iki figure{height:clamp(220px,58vw,560px)}.bos .kes{inset:0}
 .yer figure.g,.ik figure.g{grid-column:1/-1}.yer figure,.ik figure,.yer figure.y,.ik figure.y{grid-column:span 3;aspect-ratio:16/10}.ik figure.g{order:-1}
 }
@@ -130,7 +137,7 @@ section{position:relative;scroll-margin-top:0}
 .hero{height:54svh}
 .ada{height:auto}.ada .f{height:70vw}#p3 h2{position:static;padding:22px var(--m) 0;font-size:10vw}#p3 .yer{padding-top:18px}
 .ad h1{font-size:10.1vw}
-.nav,.sk,.bos{grid-template-columns:1fr 1fr}.bos.d6 figure{height:88vw}.nav a,.nav a:nth-child(n+4){height:38vw;grid-column:auto}.nav a:first-child{grid-column:1/-1}.nav a:first-child>img{width:46%}.sk figure{height:62vw}
+.nav,.bos{grid-template-columns:1fr 1fr}.bos.d6 figure{height:88vw}.nav a,.nav a:nth-child(n+4){height:38vw;grid-column:auto}.nav a:first-child{grid-column:1/-1}.nav a:first-child>img{width:46%}.sk figure,.sk figure:nth-child(-n+3){grid-column:span 6;height:62vw}.sk figure:first-child,.sk figure:nth-child(2),.sk figure:nth-child(3){grid-column:1/-1;height:98vw}.uc3{grid-template-columns:1fr 1fr}.uc3 figure:last-child{grid-column:1/-1;padding-top:46px}.uc3 figure:last-child::before{left:50%;top:22px;rotate:90deg}
 .zl{grid-template-columns:1fr 1fr}.ik figure.t{aspect-ratio:2}
 .bos figcaption{padding-inline:14px}
 }
@@ -180,9 +187,20 @@ section{position:relative;scroll-margin-top:0}
 </section>
 
 <section id="p4">
-  <div class="sk" id="sk"></div>
+  <div class="sk" id="sk"><figure style="--b:#e0212f"><img src="img/r-bilye.webp" width="1200" height="1020" loading="lazy" alt="Bilye: altın top üstünde dönen, zırh kabuğu açık robot"><figcaption>Bilye</figcaption></figure>
+  <figure style="--b:#f3e7d0;--c:#15120f"><img src="img/r-kurbaga.webp" width="1136" height="1200" loading="lazy" alt="Kurbağa: tahta araba gövdeli, tepesinde yeşil kurbağa oturan robot"><figcaption>Kurbağa</figcaption></figure>
+  <figure style="--b:#ffc629;--c:#15120f"><img src="img/r-fanus.webp" width="1091" height="1200" loading="lazy" alt="Fanus: cam kubbesinde yeşil jöle olan bakır robot"><figcaption>Fanus</figcaption></figure>
+  <figure style="--b:#ff7a2f;--c:#15120f"><img src="img/r-hurdaci.webp" width="854" height="860" loading="lazy" alt="Hurdacı: televizyon kafalı, paslı parçalardan yapılmış robot"><figcaption>Hurdacı</figcaption></figure>
+  <figure style="--b:#bba4ff;--c:#15120f"><img src="img/r-zehir.webp" width="730" height="860" loading="lazy" alt="Zehir: yeşil sıvı tüplü, paletli robot"><figcaption>Zehir</figcaption></figure>
+  <figure style="--b:#ff5a86"><img src="img/r-piksel.webp" width="860" height="781" loading="lazy" alt="Piksel: nane yeşili, oyun konsolu yüzlü robot"><figcaption>Piksel</figcaption></figure>
+  <figure style="--b:#17924f"><img src="img/r-filiz.webp" width="749" height="860" loading="lazy" alt="Filiz: tek yeşil gözlü, sırtında çiçekli saksı taşıyan robot"><figcaption>Filiz</figcaption></figure>
+  <figure style="--b:#9ad7ff;--c:#15120f"><img src="img/r-denizalti.webp" width="839" height="860" loading="lazy" alt="Denizaltı: yuvarlak lombozlu, dört bacaklı lacivert robot"><figcaption>Denizaltı</figcaption></figure>
+  <figure style="--b:#0fa596"><img src="img/koza.webp" width="790" height="795" loading="lazy" alt="Koza: kabuklu, iki dev tekerlekli robot"><figcaption>Koza</figcaption></figure>
+  <figure style="--b:#ffc629;--c:#15120f"><img src="img/tekteker.webp" width="510" height="700" loading="lazy" alt="Tekteker: tek büyük tekerlek üstünde, yarı kapalı sarı gözlü robot"><figcaption>Tekteker</figcaption></figure>
+  <figure style="--b:#e0212f"><img src="img/r-kukla.webp" width="860" height="810" loading="lazy" alt="Kukla: çarpışma testi mankeni gibi sarı siyah robot"><figcaption>Kukla</figcaption></figure></div>
+  <div class="yuk"><h2>Yükleyici</h2><div class="uc3"><figure><img src="img/r-y1.webp" width="1200" height="1198" loading="lazy" alt="Yükleyici, yükseltmesiz hali"><figcaption>Başlangıç</figcaption></figure><figure><img src="img/r-y2.webp" width="1200" height="1198" loading="lazy" alt="Yükleyici, döner namlulu kol ve kafada radar"><figcaption>Gatling + Radar</figcaption></figure><figure><img src="img/r-y3.webp" width="1200" height="1198" loading="lazy" alt="Yükleyici, balyoz kol, kazan gövde ve zırh plakasıyla en üst hali"><figcaption>Tam evrim</figcaption></figure></div></div>
   <div class="up in"><h2 class="giz">Yükseltme kartları</h2>
-  <div class="cards"><span class="kart" style="--kg:url(img/k1.webp)"><b></b><img src="img/k1.webp" width="412" height="612" loading="lazy" alt="Kafa kartı: Nişan, kristal çerçeve"><i class="isik"></i><i class="folyo"></i><i class="parla"></i></span><span class="kart" style="--kg:url(img/k2.webp)"><b></b><img src="img/k2.webp" width="412" height="612" loading="lazy" alt="Sol kol kartı: Delme, evrim hazır"><i class="isik"></i><i class="folyo"></i><i class="parla"></i></span><span class="kart" style="--kg:url(img/k3.webp)"><b></b><img src="img/k3.webp" width="412" height="612" loading="lazy" alt="Bacak kartı: Koşu, altın çerçeve"><i class="isik"></i><i class="folyo"></i><i class="parla"></i></span></div></div>
+  <div class="cards"><span class="kart" style="--kg:url(img/k1.webp);--g:.36;--c1:#e27cff;--c2:#ff5fd2;--fo:.18"><b></b><img src="img/k1.webp" width="412" height="612" loading="lazy" alt="Kafa kartı: Nişan, kristal çerçeve"><i class="isik"></i><i class="folyo"></i><i class="parla"></i></span><span class="kart" style="--kg:url(img/k2.webp)"><b></b><img src="img/k2.webp" width="412" height="612" loading="lazy" alt="Sol kol kartı: Delme, evrim hazır"><i class="isik"></i><i class="folyo"></i><i class="parla"></i></span><span class="kart" style="--kg:url(img/k3.webp)"><b></b><img src="img/k3.webp" width="412" height="612" loading="lazy" alt="Bacak kartı: Koşu, altın çerçeve"><i class="isik"></i><i class="folyo"></i><i class="parla"></i></span></div></div>
 </section>
 
 <section id="p5">
@@ -202,10 +220,9 @@ section{position:relative;scroll-margin-top:0}
 </main>
 <script>
 {const $=i=>document.getElementById(i);
-const N=[['Dice Masters','hile','#e0212f','',78],['Zarlar','z-d20','#ffc629','#15120f',66],['ChimeraPunk','c-fener','#2f7d32','',0],['Skinler','kukla','#2456e6','',62],['İkiz Devre','i-duvar','#4a4128','',0]];
+const N=[['Dice Masters','hile','#e0212f','',78],['Zarlar','z-d20','#ffc629','#15120f',66],['ChimeraPunk','c-fener','#2f7d32','',0],['Robotlar','r-bilye','#2456e6','',62],['İkiz Devre','i-duvar','#4a4128','',0]];
 const nav=$('nav');nav.innerHTML=N.map(([t,f,b,c,w],i)=>`<a href="#p${i+1}" style="--b:${b};--w:${w}%${c?';--c:'+c:''}"><img ${w?'':'class="f"'} src="img/${f}.webp" alt=""><span class="n">${t}</span></a>`).join('');
 $('zl').innerHTML=[['d20','Kırmızı simli yirmi yüzlü zar'],['d100','Altın çerçeveli yüz yüzlü zar'],['rulet','Rulet çarklı kırmızı zar'],['saat','Kasa kilidi kadranlı gri zar'],['d12','Kurukafalı lacivert on iki yüzlü zar'],['cuha','Yeşil çuhalı, altın köşeli, fiş noktalı zar'],['yildiz','Takımyıldızlı yirmi yüzlü zar'],['cam','Kesme cam zar'],['sarhos','İçi içki dolu turuncu cam zar'],['d8','Pusula işlemeli altın zar']].map(([f,a],i)=>`<img src="img/z-${f}.webp" style="--d:${-i*1.3}s" loading="lazy" alt="${a}">`).join('');
-$('sk').innerHTML=[['Kukla','kukla','#2456e6','','çarpışma testi mankeni gibi sarı siyah robot'],['Piksel','piksel','#ff5a86','','nane yeşili, oyun konsolu yüzlü robot'],['Denizaltı','denizalti','#ffc629','#15120f','yuvarlak lombozlu, yengeç bacaklı lacivert robot'],['Filiz','filiz','#17924f','','tek yeşil gözlü, sırtında çiçekli saksı taşıyan robot'],['Tekteker','tekteker','#ff7a2f','#15120f','tek büyük tekerlek üstünde, yarı kapalı sarı gözlü robot'],['Koza','koza','#bba4ff','#15120f','yarı saydam kabuklu, iki dev tekerlekli robot']].map(([n,f,b,c,a])=>`<figure style="--b:${b}${c?';--c:'+c:''}"><img src="img/${f}.webp" loading="lazy" alt="${n}: ${a}"><figcaption>${n}</figcaption></figure>`).join('');
 const sakin=matchMedia('(prefers-reduced-motion:reduce)');
 
 /* oyundaki perde ve rulet kapısı: iki yarım, yalnız transform */
@@ -216,7 +233,7 @@ const oyna=(e,n,ac)=>Promise.all([...e.children].map((k,i)=>{const o={transform:
 let sira=0,mesgul=false;
 
 /* geçişte bölümün kendi parçaları ekrana savrulur */
-const PARCA={1:['z-rulet','z-d20','z-cuha'],2:['z-d20','z-d100','z-rulet','z-saat','z-d12','z-cuha','z-yildiz','z-sarhos','z-d8'],3:['k1','k2','k3'],4:['k1','k2','k3']};
+const PARCA={1:['z-rulet','z-d20','z-cuha'],2:['z-d20','z-d100','z-rulet','z-saat','z-d12','z-cuha','z-yildiz','z-sarhos','z-d8'],3:['k1','k2','k3'],4:['k1','k2','k3','r-bilye','r-fanus','r-kurbaga']};
 const savur=async i=>{const L=PARCA[i];if(!L)return;const e=document.createElement('div'),W=innerWidth,H=innerHeight,n=W<700?9:14;e.className='uc';e.setAttribute('aria-hidden','true');const g=[...Array(n)].map((_,k)=>{const m=new Image();m.alt='';m.src=`img/${L[k%L.length]}.webp`;m.style.setProperty('--w',Math.round(Math.min(W,1500)*(.09+.1*((k*37%10)/10))*(W<700?1.9:1))+'px');e.append(m);return m});
 await Promise.race([Promise.all(g.map(m=>m.decode().catch(()=>{}))),new Promise(r=>setTimeout(r,500))]);document.body.append(e);
 await Promise.all(g.map((m,k)=>{const a=k/n*6.283+.4,R=Math.hypot(W,H)*.62,q=.16+.28*((k*7%n)/n),x=W/2,y=H/2,o=(k%2?1:-1)*(200+k*17%160),t=(X,Y,d,s)=>`translate3d(${X}px,${Y}px,0) rotate(${d}deg) scale(${s})`;
@@ -231,13 +248,14 @@ const BZ='cubic-bezier(.16,1,.3,1)',YAY='cubic-bezier(.2,1.35,.4,1)',HAR=[
 ['#p3 .ada img,#p5 .sis>img,#p5 .gece img',()=>[[{transform:'scale(1.2)'},{transform:'none'}],{duration:1900,easing:BZ}]],
 ['#p3 .yer figure',i=>[[{transform:`translateY(${90+i%2*50}px) rotate(${i%2?4:-4}deg) scale(.86)`},{transform:'none'}],{duration:950,delay:i%2*110,easing:YAY}]],
 ['#sk img',i=>[[{transform:'translateY(-150%)',easing:'cubic-bezier(.5,0,.9,.6)'},{transform:'translateY(0) scale(1.1,.86)',offset:.5,easing:'ease-out'},{transform:'translateY(-7%) scale(.97,1.04)',offset:.7,easing:'ease-in'},{transform:'translateY(0) scale(1.03,.97)',offset:.87},{transform:'none'}],{duration:900,delay:i*80}]],
+['.uc3 img',i=>[[{transform:i?'translateX(-55%) scale(.7)':'translateY(-60%)'},{transform:'none'}],{duration:900,delay:i*380,easing:YAY}]],
 ['.kart',i=>[[{translate:`${60-i*14}vw -30px`,rotate:'y 200deg',scale:.8},{translate:'0 0',rotate:'y 0deg',scale:1}],{duration:1050,delay:i*150,easing:'cubic-bezier(.2,.85,.25,1)'}]],
 ['#p5 .ik figure img',i=>[[{clipPath:'inset(0 50%)',transform:'scale(1.25)'},{clipPath:'inset(0 0%)',transform:'none'}],{duration:900,delay:i%4*110,easing:'cubic-bezier(.7,0,.2,1)'}]]];
 const GIR=new Map;
 const cal=o=>{o.b=1;o.a.forEach(a=>{a.currentTime=0;a.play()})};
 const giris=(h,z)=>{for(const[k,o]of GIR)if(h.contains(k)&&k.getBoundingClientRect().top<innerHeight*.95&&(z||!o.b))cal(o)};
 if(!sakin.matches){const io=new IntersectionObserver(l=>{if(mesgul)return;l.forEach(e=>{const o=GIR.get(e.target);if(e.isIntersecting&&!o.b)cal(o)})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
-for(const[s,f]of HAR){const G=new Map;document.querySelectorAll(s).forEach(m=>{const k=m.closest('.bos,.zl,.sk,.cards,.ada,.sis,.gece,.yer figure,.ik figure,#film');G.has(k)||G.set(k,[]);G.get(k).push(m)});let q=0;
+for(const[s,f]of HAR){const G=new Map;document.querySelectorAll(s).forEach(m=>{const k=m.closest('.bos,.zl,.sk,.uc3,.cards,.ada,.sis,.gece,.yer figure,.ik figure,#film');G.has(k)||G.set(k,[]);G.get(k).push(m)});let q=0;
 for(const[k,L]of G){if(k.getBoundingClientRect().top<innerHeight){q+=L.length;continue}const tek=G.size>1&&L.length===1;GIR.set(k,{b:0,a:L.map((m,i)=>{const[x,o]=f(tek?q+i:i),a=m.animate(x,{fill:'backwards',...o});a.pause();return a})});q+=L.length;io.observe(k)}}
 addEventListener('beforeprint',()=>GIR.forEach(o=>o.a.forEach(a=>a.finish())))}
 const git=async id=>{const h=$(id),n=['perde','kapi'][sira++%2];if(sakin.matches||!hazir[n]||mesgul){h.scrollIntoView();return}
