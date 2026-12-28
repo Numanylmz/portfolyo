@@ -1,0 +1,33 @@
+Bu klasördeki yazı tipleri SIL Open Font License 1.1 ile dağıtılır (https://openfontlicense.org). Yalnız sitede geçen harfler alındı ve adları değiştirildi.
+Asılları: https://github.com/google/fonts
+
+AlegreyaSans-ExtraBold
+AlegreyaSans-Medium
+ChakraPetch-Bold
+ChakraPetch-Medium
+abrilfatface
+blackopsone
+bungee
+capriola
+chicle
+chonburi
+emblemaone
+fascinateinline
+galindo
+grenzegotisch
+limelight
+newrocker
+pressstart2p
+rammettoone
+righteous
+rubikbeastly
+rubikbubbles
+rubikdistressed
+rubikgemstones
+rubikwetpaint
+sairastencilone
+sancreek
+shrikhand
+sigmarone
+titanone
+ultra
