@@ -51,13 +51,13 @@ section{position:relative;scroll-margin-top:0}
 .dm figure{border-radius:clamp(14px,1.6vw,28px);overflow:hidden;aspect-ratio:16/9;background:#000}
 ul.et{list-style:none;padding:0;margin-top:1.4em;display:flex;flex-wrap:wrap;gap:8px}
 ul.et li{font-weight:700;border:2px solid currentColor;border-radius:99px;padding:.32em .9em}
-.bos{display:grid;grid-template-columns:repeat(4,1fr)}
-.bos figure{height:clamp(330px,43vw,780px);background:var(--b);color:#fff}
+.bos{display:grid;grid-template-columns:repeat(6,1fr)}.bos.iki{grid-template-columns:1fr 1fr}
+.bos figure{height:clamp(300px,30.5vw,580px);background:var(--b);color:var(--c,#fff)}.bos.iki figure{height:clamp(300px,36vw,680px)}
 .bos .kes{position:absolute;inset:-14% 0 0;overflow:hidden}
 .bos .kes img{position:absolute;left:50%;top:0;width:97%;max-width:none;translate:calc(-50% + var(--px,0px)) 0;transition:translate .25s ease-out}
 .bos .ort{position:absolute;inset:0;overflow:hidden}
 .bos .ort img{scale:1.05;translate:var(--px,0px) 0;transition:translate .25s ease-out}
-.bos figcaption{position:absolute;left:0;bottom:0;right:0;padding:70px 22px 20px;font-weight:900;font-stretch:120%;font-size:clamp(18px,1.9vw,34px);line-height:1;letter-spacing:-.015em;background:linear-gradient(#0000,var(--b) 74%)}
+.bos figcaption{position:absolute;left:0;bottom:0;right:0;padding:70px 22px 20px;font-weight:900;font-stretch:120%;font-size:clamp(17px,1.62vw,30px);line-height:1;letter-spacing:-.015em;background:linear-gradient(#0000,var(--b) 74%)}
 
 /* zarlar */
 #p2{background:var(--yel);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:stretch}
@@ -124,7 +124,7 @@ ul.et li{font-weight:700;border:2px solid currentColor;border-radius:99px;paddin
 .dm,.up,#p2{grid-template-columns:minmax(0,1fr)}
 .up{gap:34px}
 #p2 .eld{height:58vw}
-.bos{grid-template-columns:1fr 1fr}.bos figure{height:clamp(270px,76vw,680px)}.bos .kes{inset:0}
+.bos{grid-template-columns:repeat(3,1fr)}.bos figure{height:clamp(230px,62vw,600px)}.bos.iki figure{height:clamp(220px,58vw,560px)}.bos .kes{inset:0}
 .yer{grid-template-columns:1fr 1fr}.yer>div{grid-column:1/-1;margin-bottom:8px}
 .ik{grid-template-columns:1fr 1fr}.ik>span{display:none}.bot{bottom:-9%}
 .jobs{grid-template-columns:1fr 1fr}
@@ -133,7 +133,7 @@ ul.et li{font-weight:700;border:2px solid currentColor;border-radius:99px;paddin
 @media(max-width:600px){
 .hero{height:54svh}
 .ad h1{font-size:10.1vw}
-.nav,.sk{grid-template-columns:1fr 1fr}.nav a{height:38vw}.sk figure{height:62vw}
+.nav,.sk,.bos{grid-template-columns:1fr 1fr}.bos.d6 figure{height:88vw}.nav a{height:38vw}.sk figure{height:62vw}
 .ik,.jobs{grid-template-columns:1fr}
 .bos figcaption{padding-inline:14px}
 }
@@ -154,11 +154,19 @@ ul.et li{font-weight:700;border:2px solid currentColor;border-radius:99px;paddin
     <div><h2>Dice Masters</h2><p class="big" style="margin-top:.8em">Yalnız gece ortaya çıkan bir kumarhanede, dört kişiye kadar kasaya karşı oynanan bir zar roguelike’ı.</p>
     <ul class="et"><li>Unreal Engine</li><li>2–4 kişi online co-op</li><li>Oynanabilir demo hazır</li></ul></div>
   </div>
-  <div class="bos" id="bos">
+  <div id="bos">
+  <div class="bos d6">
+    <figure style="--b:#0fa596"><div class="kes"><img src="img/goz.webp" width="736" height="1503" loading="lazy" alt="Tek Göz: zar yüzünde diyafram gibi açılan turkuaz göz, turkuaz yelek"></div><figcaption>Tek Göz</figcaption></figure>
+    <figure style="--b:#2456e6"><div class="kes"><img src="img/ikizler.webp" width="736" height="1502" loading="lazy" alt="İkizler: zar yüzünde biri gülen iki maske, krem şapka"></div><figcaption>İkizler</figcaption></figure>
     <figure style="--b:#e0212f"><div class="kes"><img src="img/hile.webp" width="736" height="1502" loading="lazy" alt="Üçkağıtçı: kırmızı şapkalı, zar yüzünde iskambil kapıları açılan rakip"></div><figcaption>Üçkağıtçı</figcaption></figure>
-    <figure style="--b:#0fa596"><div class="kes"><img src="img/goz.webp" width="735" height="1502" loading="lazy" alt="Tek Göz: zar yüzünde diyafram gibi açılan turkuaz göz, turkuaz yelek"></div><figcaption>Tek Göz</figcaption></figure>
+    <figure style="--b:#ff7a2f;--c:#15120f"><div class="kes"><img src="img/dortduvar.webp" width="735" height="1502" loading="lazy" alt="Dört Duvar: zar yüzü taş bir kale, gri yelek"></div><figcaption>Dört Duvar</figcaption></figure>
+    <figure style="--b:#ffc629;--c:#15120f"><div class="kes"><img src="img/besibir.webp" width="735" height="1502" loading="lazy" alt="Beşibiryerde: zar yüzünde beş altın, bordo ceket"></div><figcaption>Beşibiryerde</figcaption></figure>
+    <figure style="--b:#17924f"><div class="kes"><img src="img/jackpot.webp" width="735" height="1502" loading="lazy" alt="Jackpot: zar yüzünden kırmızı bir taş çıkan rakip, bordo ceket"></div><figcaption>Jackpot</figcaption></figure>
+  </div>
+  <div class="bos iki">
     <figure style="--b:#2a0f0a"><div class="ort"><img class="f" src="img/kont.webp" width="1100" height="1375" loading="lazy" alt="Kara Elmas Kontu: tüylü şapkalı, kürk yakalı rakip, arkasında kadeh kulesi" style="object-position:50% 30%"></div><figcaption>Kara Elmas Kontu</figcaption></figure>
     <figure style="--b:#141c4a"><div class="ort"><img class="f" src="img/firtina.webp" width="1000" height="1000" loading="lazy" alt="Fırtına Şefi’nin kafası: lacivert, dişlileri görünen, şimşekli mekanik zar" style="object-position:62% 50%"></div><figcaption>Fırtına Şefi</figcaption></figure>
+  </div>
   </div>
 </section>
 
